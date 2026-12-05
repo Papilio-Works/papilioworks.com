@@ -17,7 +17,7 @@ What's working, what's coming, and what's planned for the Papilio Retrocade ecos
 |---|---|
 | Retrocade v1.3 (current) | ✓ In hand — beta units |
 | Retrocade v1.4 (production revision) | Planned — minor fixes from v1.3 feedback |
-| Production run (30+ units) | Pending pre-orders / Crowd Supply campaign |
+| First production run (30 units) | On sale on [Tindie](https://www.tindie.com/products/44523/) |
 
 ---
 

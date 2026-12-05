@@ -63,6 +63,11 @@ const config = {
             position: 'left',
           },
           {
+            href: 'https://www.tindie.com/products/44523/',
+            label: 'Buy',
+            position: 'right',
+          },
+          {
             href: 'https://papilioworks.com',
             label: 'Back to papilioworks.com',
             position: 'right',
@@ -98,6 +103,7 @@ const config = {
             title: 'Papilio Works',
             items: [
               { label: 'papilioworks.com', href: 'https://papilioworks.com' },
+              { label: 'Buy on Tindie', href: 'https://www.tindie.com/products/44523/' },
               { label: 'About', to: '/about/papilio-works' },
               { label: 'Roadmap', to: '/about/roadmap' },
             ],

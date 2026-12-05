@@ -11,11 +11,11 @@ Welcome to the **Papilio Retrocade 20K** — an FPGA retro gaming system built a
 
 This page explains the hardware and software that make up your Retrocade, and how they fit together. The rest of the guide walks you from unboxing to your first game running. Target time: **under 30 minutes**.
 
-**Watch first: Meet the Retrocade (3 minutes)**
+**Watch first: Meet the Papilio Retrocade (3 minutes)**
 
 <div style={{position: 'relative', paddingBottom: '56.25%', height: 0, overflow: 'hidden', borderRadius: '8px', marginBottom: '1rem'}}>
   <iframe
-    src="https://www.youtube-nocookie.com/embed/CSiHUbUXDKk"
+    src="https://www.youtube-nocookie.com/embed/j2TcJtxUTNA"
     title="Meet the Papilio Retrocade"
     style={{position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', border: 0}}
     allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -158,6 +158,8 @@ Papilio Loader is the tool you use on your computer to put software on the board
 | Tang Primer 20K | Not included for now: buy it from Sipeed (see below) |
 | FPGA-Companion firmware (preloaded) | ✓ |
 | A2600 + C64 cores (included) | ✓ |
+
+**Get a Retrocade:** [Papilio Retrocade on Tindie](https://www.tindie.com/products/44523/)
 
 > **For now, you supply the Tang Primer 20K core module.** Buy it directly from Sipeed's official AliExpress store; see [Tang Primer 20K: Where to Buy](../hardware/tang-primer-20k#where-to-buy) for exactly which board to get. The Retrocade board and the ESP32-S3 SuperMini are included.
 

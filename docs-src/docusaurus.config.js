@@ -63,6 +63,11 @@ const config = {
             position: 'left',
           },
           {
+            href: 'https://community.papilioworks.com',
+            label: 'Community',
+            position: 'left',
+          },
+          {
             href: 'https://www.tindie.com/products/44523/',
             label: 'Buy',
             position: 'right',

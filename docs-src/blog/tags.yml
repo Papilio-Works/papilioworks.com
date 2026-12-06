@@ -18,3 +18,7 @@ software:
   label: Software
   permalink: /software
   description: Loader, bootloader, FPGA-Companion and cores
+news:
+  label: News
+  permalink: /news
+  description: Announcements

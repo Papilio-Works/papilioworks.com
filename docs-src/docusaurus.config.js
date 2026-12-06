@@ -31,7 +31,15 @@ const config = {
           routeBasePath: '/',
           editUrl: 'https://github.com/Papilio-Retrocade/papilioworks.com/tree/main/docs-src/',
         },
-        blog: false,
+        blog: {
+          routeBasePath: 'blog',
+          blogTitle: 'Papilio Works Blog',
+          blogDescription: 'New videos and development updates for the Papilio Retrocade',
+          blogSidebarTitle: 'Recent posts',
+          blogSidebarCount: 10,
+          showReadingTime: false,
+          onUntruncatedBlogPosts: 'ignore',
+        },
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -60,6 +68,11 @@ const config = {
           {
             to: '/learn/getting-started',
             label: 'Course',
+            position: 'left',
+          },
+          {
+            to: '/blog',
+            label: 'Blog',
             position: 'left',
           },
           {
@@ -101,6 +114,7 @@ const config = {
             title: 'Community',
             items: [
               { label: 'community.papilioworks.com', href: 'https://community.papilioworks.com' },
+              { label: 'Blog', to: '/blog' },
               { label: 'GitHub', href: 'https://github.com/Papilio-Retrocade' },
             ],
           },

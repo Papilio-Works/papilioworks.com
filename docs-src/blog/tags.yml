@@ -1,0 +1,20 @@
+video:
+  label: Video
+  permalink: /video
+  description: New videos
+retrocade:
+  label: Retrocade
+  permalink: /retrocade
+  description: The Papilio Retrocade board
+getting-started:
+  label: Getting Started
+  permalink: /getting-started
+  description: Posts that go with the Getting Started course
+board-recovery:
+  label: Board Recovery
+  permalink: /board-recovery
+  description: Board Recovery page
+software:
+  label: Software
+  permalink: /software
+  description: Loader, bootloader, FPGA-Companion and cores

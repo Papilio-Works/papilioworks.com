@@ -1,0 +1,3 @@
+/* Brand logo in the header. Kept out of style.css so the loader sync bot can't overwrite it. */
+.nav-logo { display: inline-flex; align-items: center; gap: 10px; }
+.nav-logo img { width: 32px; height: 32px; display: block; }

@@ -58,7 +58,7 @@ const config = {
         title: 'Papilio Works',
         logo: {
           alt: 'Papilio Works',
-          src: 'img/logo.svg',
+          src: 'img/logo.png',
           href: 'https://papilioworks.com',
           target: '_self',
         },

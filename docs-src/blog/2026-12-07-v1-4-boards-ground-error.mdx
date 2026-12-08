@@ -1,0 +1,37 @@
+---
+slug: v1-4-boards-ground-error
+title: "We found a ground routing error on the v1.4 boards, and v1.5 is on order"
+authors: [jack]
+tags: [retrocade, news]
+---
+
+Our 20 Papilio Retrocade v1.4 boards arrived, and we found a routing error: the ESP32 is not connected to system ground. The corrected v1.5 boards are being ordered today.
+
+![Twenty Papilio Retrocade v1.4 boards in orange anti-static bubble wrap, with four unwrapped boards in front](./images/v1-4-boards-delivery.jpg)
+
+{/* truncate */}
+
+## What went wrong
+
+On the v1.4 board, the ground pin of the ESP32-S3 isn't tied to the system ground. A board with a floating ESP32 ground isn't one we want to sell, so none of the v1.4 boards will go on Tindie. The error is fixed in the v1.5 layout, and the v1.5 order goes in today.
+
+## The workaround
+
+The 20 v1.4 boards should work if you solder one wire between the **GND pin of the ESP32** and the **shield pin of the HDMI connector**. That ties the ESP32 ground to the system ground.
+
+We don't want to sell boards that need a fix like that. They are perfectly good boards otherwise, though, and we'd rather they went to people who can use them than sit in a box.
+
+## Want one?
+
+If you're comfortable with a soldering iron and want a v1.4 board, you can have one **for the cost of shipping**.
+
+1. Post in the [community forum](https://community.papilioworks.com) and say you'd like a v1.4 board.
+2. We'll work out the shipping with you there.
+
+![Bare Papilio Retrocade v1.4 boards, marked PL1000 V1.4](./images/v1-4-boards-bare.jpg)
+
+There are 20 boards, so ask early. The v1.4 boards come bare, so you'll need to supply both modules yourself: a Sipeed Tang Primer 20K core module ([where to buy](/hardware/tang-primer-20k#where-to-buy)) and an [ESP32-S3 SuperMini](/hardware/esp32-s3-supermini).
+
+## Want a finished board?
+
+Wait for v1.5. The corrected boards will be announced here and in the forum when they arrive. In the meantime, the [v1.3 prototype boards are on Tindie](/blog/retrocade-boards-on-tindie).

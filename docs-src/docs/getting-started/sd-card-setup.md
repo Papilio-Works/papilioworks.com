@@ -79,7 +79,7 @@ ROM files are copyrighted. You'll need to source your own. Many classic games ha
 
 ## Step 4: Insert and Test
 
-1. Insert the microSD card into the **Tang Primer 20K's** microSD slot, on the underside of the module at the end with the JTAG connector. The ESP32-S3 SuperMini has no SD card slot; FPGA-Companion reads the card through the FPGA
+1. Insert the microSD card into the **Tang Primer 20K's** microSD slot, on the underside of the module at the end with the JTAG connector. You can put the card in or take it out with the module in its socket; there's no need to remove it. The ESP32-S3 SuperMini has no SD card slot; FPGA-Companion reads the card through the FPGA
 2. Power on the Retrocade
 3. In the OSD menu, navigate to the ROM browser for your loaded core
 4. Your ROM files should appear in the list

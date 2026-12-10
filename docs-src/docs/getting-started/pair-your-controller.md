@@ -29,33 +29,48 @@ Original Xbox One controllers (pre-Series) use a proprietary wireless protocol a
 
 ## Pairing a Bluetooth Controller
 
-:::note[Content Coming Soon]
-OSD screenshots for the pairing process will be added here.
+There's no pairing menu. While FPGA-Companion is running, the board looks for new Bluetooth
+controllers by itself: it searches for 5 seconds, waits 10 seconds, and repeats, as long as it
+has room for another device (up to four). Put your controller in **pairing mode** and leave it
+there until it connects, which takes up to about **15 seconds**.
+
+:::tip
+The search pauses while a core is being programmed over WiFi. Pair before or after, not during.
 :::
 
-### Xbox Series X/S
+### Xbox Series X|S
 
-1. Power on your controller (press the Xbox button)
-2. Put the controller in pairing mode: **hold the small sync button** on the top of the controller for 3 seconds until the Xbox button flashes rapidly
-3. On the Retrocade OSD, navigate to **Settings → Bluetooth → Pair New Device**
-4. The controller should appear in the device list within a few seconds
-5. Select it to pair — the Xbox button will go solid when paired
+1. Turn the controller on (press the Xbox button).
+2. Hold the small **pair** button on the top of the controller until the Xbox button flashes quickly.
+3. Wait up to 15 seconds. When it connects, the Xbox button stops flashing.
 
 ### PS4 DualShock 4
 
-1. Make sure the controller is off
-2. Hold **Share + PS button** simultaneously until the light bar flashes white (pairing mode)
-3. On the Retrocade OSD, navigate to **Settings → Bluetooth → Pair New Device**
-4. Select the DualShock 4 from the list
-5. Light bar turns blue when paired
+1. Make sure the controller is off.
+2. Hold **Share** and the **PS** button until the light bar flashes.
+3. Wait up to 15 seconds for it to connect.
 
 ### PS5 DualSense
 
-1. Make sure the controller is off
-2. Hold **Create button + PS button** simultaneously until the light bar flashes (pairing mode)
-3. On the Retrocade OSD, navigate to **Settings → Bluetooth → Pair New Device**
-4. Select the DualSense from the list
-5. Light bar turns solid when paired
+1. Make sure the controller is off.
+2. Hold **Create** and the **PS** button until the light bar flashes.
+3. Wait up to 15 seconds for it to connect.
+
+---
+
+## Opening the Menu
+
+Once a controller is connected, press **Menu** (≡) on an Xbox controller, or **Options** on a
+PlayStation controller, to open the on-screen menu. Press it again to close it.
+
+| In the menu | Xbox | PlayStation |
+|---|---|---|
+| Move | D-pad or left stick | D-pad or left stick |
+| Select | A | Cross |
+| Close | B or Menu | Circle or Options |
+
+With a USB keyboard: **F12** opens and closes the menu, the arrow keys move, **Enter** or
+**Space** selects, and **Esc** closes it.
 
 ---
 
@@ -71,7 +86,7 @@ Default mapping varies by core. The OSD menu allows remapping all buttons.
 
 ## Using a USB Keyboard or Gamepad
 
-USB Host is **off by default**. To enable it, start FPGA-Companion and press the board's **BOOT** button once. The board will restart, and the RGB LED will turn **turquoise** when it comes back up.
+USB Host is **off by default**. To turn it on, start FPGA-Companion and press the ESP32-S3 SuperMini's **BOOT** button once. The board restarts, and its RGB LED turns **turquoise** (green means USB Host is off). Press **BOOT** again to turn it back off. The setting is saved, so it stays the way you left it after a power cycle.
 
 Open the OSD menu and confirm that **USB Host** is **On**. You can now connect a keyboard, mouse, or gamepad to the ESP32-S3 SuperMini's **USB-C port** using a USB-C adapter or OTG cable. USB HID devices are recognized automatically — no pairing needed.
 
@@ -85,9 +100,7 @@ A USB keyboard is very useful for the C64 core, which supports full keyboard inp
 
 ## Pairing Remembers Your Controllers
 
-FPGA-Companion stores paired controller info in flash memory. Your controller will reconnect automatically on next power-on — no re-pairing needed.
-
-To remove a paired controller, navigate to **Settings → Bluetooth → Manage Devices**.
+FPGA-Companion stores paired controller info in flash memory. Your controller reconnects automatically the next time you turn it and the board on, with no re-pairing.
 
 ---
 
@@ -95,16 +108,16 @@ To remove a paired controller, navigate to **Settings → Bluetooth → Manage D
 
 | Symptom | Fix |
 |---|---|
-| Controller doesn't appear in scan | Make sure controller is in **pairing mode** (flashing light), not just powered on |
-| Controller paired but inputs not working | Check the ROM browser — some button presses may open the OSD rather than pass to the game |
-| Xbox controller keeps disconnecting | Try pairing via USB cable first, then disconnect |
-| PS5 controller shows "DualSense" but doesn't respond | Confirm FPGA-Companion version — PS5 support was added in v0.9 |
+| Controller doesn't connect | Make sure it's in **pairing mode** (light flashing quickly), not just on, and wait up to 15 seconds. The search pauses while a core is being programmed over WiFi |
+| A fifth controller won't connect | The board connects up to four Bluetooth devices at a time; turn one off |
+| The menu opened in the middle of a game | **Menu** (Xbox) or **Options** (PlayStation) opens the menu; press it again, or B / Circle, to close it |
+| Controller disconnects during play | Move closer to the board; some USB-C chargers cause interference, so try a different power source |
 
 ---
 
 ## You're Ready to Play
 
-Everything is set up. Connect your HDMI cable to a monitor, power on the Retrocade through the ESP32-S3 SuperMini's USB-C port, and use the OSD to select a ROM.
+Everything is set up. Connect your HDMI cable to a monitor, power on the Retrocade through the ESP32-S3 SuperMini's USB-C port, press **Menu** (Xbox) or **Options** (PlayStation) to open the menu, and pick a game.
 
 ---
 

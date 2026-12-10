@@ -38,7 +38,7 @@ This FAQ will be populated from real support questions as they come in. Check ba
 ## ROM / SD Card Issues
 
 **SD card not detected**
-- Ensure card is inserted in the ESP32-S3 SuperMini slot
+- Ensure the card is in the Tang Primer 20K's microSD slot (the ESP32-S3 SuperMini has no SD slot)
 - Ensure card is formatted FAT32 (not exFAT)
 
 **ROMs don't appear in the browser**
@@ -50,7 +50,7 @@ This FAQ will be populated from real support questions as they come in. Check ba
 ## Controller Issues
 
 **Bluetooth controller won't pair**
-- Put controller in **pairing mode** (not just powered on) — see [Pair Your Controller](../getting-started/pair-your-controller)
+- Put controller in **pairing mode** (not just powered on), and keep it there for up to 15 seconds: the board looks for new controllers every 15 seconds — see [Pair Your Controller](../getting-started/pair-your-controller)
 
 **Controller disconnects during gameplay**
 - Try moving closer to the board

@@ -42,7 +42,7 @@ The three boards stack together:
 |---|---|---|
 | Retrocade | Winbond W9825G6KH-6 32MB SDRAM | Provides extra RAM for cores; HDMI output |
 | Tang Primer 20K | Gowin GW2A-LV18 + 128MB DDR3 | Runs the FPGA core |
-| ESP32-S3 SuperMini | Espressif ESP32-S3 | WiFi, BLE, OSD, SD card |
+| ESP32-S3 SuperMini | Espressif ESP32-S3 | WiFi, BLE, OSD; reads the SD card (in the Tang Primer 20K's slot) through the FPGA |
 
 ---
 

@@ -79,7 +79,7 @@ ROM files are copyrighted. You'll need to source your own. Many classic games ha
 
 ## Step 4: Insert and Test
 
-1. Insert the microSD card into the **ESP32-S3 SuperMini** SD card slot (on the side)
+1. Insert the microSD card into the **Tang Primer 20K's** microSD slot. The ESP32-S3 SuperMini has no SD card slot; FPGA-Companion reads the card through the FPGA
 2. Power on the Retrocade
 3. In the OSD menu, navigate to the ROM browser for your loaded core
 4. Your ROM files should appear in the list
@@ -90,7 +90,7 @@ ROM files are copyrighted. You'll need to source your own. Many classic games ha
 
 | Symptom | Fix |
 |---|---|
-| SD card not detected | Re-seat the card. Confirm it's in the ESP32-S3, not the Tang Primer 20K |
+| SD card not detected | Re-seat the card in the Tang Primer 20K's microSD slot (the ESP32-S3 SuperMini has no SD slot) |
 | "No files found" in ROM browser | Check folder name exactly (`a2600/` not `Atari2600/`). FAT32 is case-insensitive but the expected folder names are lowercase |
 | Card detected but can't read files | Re-format as FAT32. exFAT will not work |
 | Some ROMs don't show up | The ROM browser filters by extension. Confirm your file extension matches the expected formats |

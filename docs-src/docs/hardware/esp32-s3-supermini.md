@@ -24,7 +24,6 @@ The SuperMini is tiny — barely larger than its USB-C connector. Shown here (ba
 | Bluetooth | BLE 5.0 |
 | Flash | 4–8 MB (varies by vendor) |
 | PSRAM | 2–8 MB (varies by vendor) |
-| SD Card | microSD slot (FAT32) |
 | USB | USB-C, USB OTG |
 
 ---
@@ -37,7 +36,7 @@ The SuperMini is tiny — barely larger than its USB-C connector. Shown here (ba
 | **OSD menu** | On-screen display rendered over HDMI via FPGA |
 | **WiFi OTA** | Wireless push of FPGA bitfiles and firmware updates |
 | **BLE gamepad** | Pairs and manages Xbox/PS4/PS5 controllers |
-| **SD card** | Hosts ROM files, core bitfiles, and configuration |
+| **SD card** | Reads ROM files and configuration from the microSD card in the Tang Primer 20K's slot, through the FPGA (the SuperMini has no SD slot of its own) |
 | **JTAG bridge** | Programs the FPGA via SPI-to-JTAG bridge |
 
 ---

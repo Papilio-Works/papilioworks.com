@@ -88,9 +88,9 @@ Default mapping varies by core. The OSD menu allows remapping all buttons.
 
 USB Host is **off by default**. To turn it on, start FPGA-Companion and press the ESP32-S3 SuperMini's **BOOT** button once. The board restarts, and its RGB LED turns **turquoise** (green means USB Host is off). Press **BOOT** again to turn it back off. The setting is saved, so it stays the way you left it after a power cycle.
 
-Open the OSD menu and confirm that **USB Host** is **On**. You can now connect a keyboard, mouse, or gamepad to the ESP32-S3 SuperMini's **USB-C port** using a USB-C adapter or OTG cable. USB HID devices are recognized automatically — no pairing needed.
+You can now connect a keyboard, mouse, or gamepad to the ESP32-S3 SuperMini's **USB-C port**. The usual setup is a **USB hub** in that port, with your keyboard and gamepad plugged into the hub; a single device also works with a USB-C adapter or OTG cable. USB HID devices are recognized automatically — no pairing needed.
 
-While the ESP32-S3's USB-C port is used for a USB device, power the board through the **Retrocade board's USB-C port** (the one wired to the FPGA).
+While the ESP32-S3's USB-C port is used as a host, power the board through the **Retrocade board's USB-C port** (the one wired to the FPGA). Both USB-C ports can be powered at the same time.
 
 :::tip[C64 Users]
 A USB keyboard is very useful for the C64 core, which supports full keyboard input for BASIC and games that use keyboard controls.
@@ -108,7 +108,7 @@ FPGA-Companion stores paired controller info in flash memory. Your controller re
 
 | Symptom | Fix |
 |---|---|
-| Controller doesn't connect | Make sure it's in **pairing mode** (light flashing quickly), not just on, and wait up to 15 seconds. The search pauses while a core is being programmed over WiFi |
+| Controller doesn't connect | Make sure it's in **pairing mode** (light flashing quickly), not just on, and wait up to 15 seconds. The search pauses while a core is being programmed over WiFi. Holding the pair button again makes a controller pair again from scratch |
 | A fifth controller won't connect | The board connects up to four Bluetooth devices at a time; turn one off |
 | The menu opened in the middle of a game | **Menu** (Xbox) or **Options** (PlayStation) opens the menu; press it again, or B / Circle, to close it |
 | Controller disconnects during play | Move closer to the board; some USB-C chargers cause interference, so try a different power source |

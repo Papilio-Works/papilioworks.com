@@ -94,6 +94,8 @@ While the ESP32-S3's USB-C port is used as a host, power the board through the *
 
 :::tip[C64 Users]
 A USB keyboard is very useful for the C64 core, which supports full keyboard input for BASIC and games that use keyboard controls.
+
+To play with a USB gamepad on the C64 core, open the menu, go to **System** and set **Joyport 1** (or 2, whichever port the game reads) to **USB #1 Joy**, then **Settings → Save settings** so the choice survives a restart.
 :::
 
 ---

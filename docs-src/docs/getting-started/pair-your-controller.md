@@ -88,7 +88,7 @@ Default mapping varies by core. The OSD menu allows remapping all buttons.
 
 USB Host is **off by default**. To turn it on, start FPGA-Companion and press the ESP32-S3 SuperMini's **BOOT** button once. The board restarts, and its RGB LED turns **turquoise** (green means USB Host is off). Press **BOOT** again to turn it back off. The setting is saved, so it stays the way you left it after a power cycle.
 
-You can now connect a keyboard, mouse, or gamepad to the ESP32-S3 SuperMini's **USB-C port**. The usual setup is a **USB hub** in that port, with your keyboard and gamepad plugged into the hub; a single device also works with a USB-C adapter or OTG cable. USB HID devices are recognized automatically — no pairing needed.
+You can now connect a keyboard, mouse, or gamepad to the ESP32-S3 SuperMini's **USB-C port**. The usual setup is a **USB-C to USB-A adapter** (often sold as a USB OTG adapter) in that port, a **USB hub** plugged into the adapter, and your keyboard and gamepad plugged into the hub. A single device can go straight into the adapter. USB HID devices are recognized automatically — no pairing needed.
 
 While the ESP32-S3's USB-C port is used as a host, power the board through the **Retrocade board's USB-C port** (the one wired to the FPGA). Both USB-C ports can be powered at the same time.
 

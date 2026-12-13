@@ -1,0 +1,50 @@
+---
+slug: four-new-videos-assembly-controllers-usb-hub
+title: "Four new videos: assembly, controllers, USB host, and a USB hub crash"
+authors: [jack]
+tags: [video, retrocade, getting-started, software]
+---
+
+import YouTube from '@site/src/components/YouTube';
+
+Three new lessons for the Getting Started course are up, and so is the first episode of Retrocade Journey, the build-in-public story of bringing the Papilio Retrocade to life. The episode ends with a new release, FPGA-Companion v2.2.6.
+
+{/* truncate */}
+
+## Retrocade Journey: Fixing USB Hub Crashes
+
+<YouTube id="8gb4ZP6q9u4" title="Retrocade Journey: Fixing USB Hub Crashes" />
+
+The Retrocade crashed and restarted every few seconds as soon as a USB keyboard and a USB gamepad were plugged into a hub. There was no screen to look at and no cable to read a log from, so the episode shows how I found a way to look inside:
+
+- sending debug logs over Wi-Fi so the board can be watched while it runs
+- turning a crash report into the exact line of code
+- finding the bug in Espressif's `usb_host_hid` library, testing a quick patch, and then the real fix
+
+The patch only proved what the cause was. Espressif had already fixed the same bug in version 1.0.3 of the library, so the real fix is an upgrade. **FPGA-Companion v2.2.6** upgrades `usb_host_hid` to 1.2.1 and removes the patched copy. Download it from the [v2.2.6 release](https://github.com/Papilio-Retrocade/FPGA-Companion/releases/tag/v2.2.6), or let the [Board Recovery page](https://papilioworks.com/board-recovery/) install it for you.
+
+The library is Espressif's and is licensed under Apache-2.0.
+
+## Put It Together
+
+<YouTube id="XsnNAanTzqw" title="Put It Together" />
+
+Seat the Tang Primer 20K and the ESP32-S3 SuperMini on the Retrocade board, learn what each port is for, and connect the display, the SD card and the USB-C cable the right way.
+
+**Next:** read the lesson, with a short quiz, in the [Getting Started course](/learn/getting-started/meet-the-retrocade/assembly-and-connections).
+
+## Pair a Controller and Play
+
+<YouTube id="5x4ILbxqcRo" title="Pair a Controller and Play" />
+
+Put an Xbox Series X|S, PS4 or PS5 controller in pairing mode and let the board find it. Then open the on-screen menu with the controller, pick a game and play it. The board remembers your controller.
+
+**Next:** read the lesson, with a short quiz, in the [Getting Started course](/learn/getting-started/controllers-and-input/pairing-a-gamepad).
+
+## Plug In a USB Keyboard or Gamepad
+
+<YouTube id="RJd9SeRu_1I" title="Plug In a USB Keyboard or Gamepad" />
+
+Turn USB Host mode on and off with the BOOT button and read the LED. Power the board from the Retrocade's own USB-C port while the ESP32's port is in use, then use a USB keyboard or gamepad with no pairing. A USB hub works too, including a keyboard and a gamepad on the same hub, as long as you are on FPGA-Companion v2.2.5 or later (v2.2.6 has the permanent fix).
+
+**Next:** read the lesson, with a short quiz, in the [Getting Started course](/learn/getting-started/controllers-and-input/usb-host-mode).

@@ -28,7 +28,9 @@ Download a Retrocade-ready `.bin` bitstream for the core you want to load:
 | Core | Download |
 |---|---|
 | Atari 2600 (A2600Nano) | [a2600nano_retrocade.bin](https://github.com/Papilio-Retrocade/A2600Nano/releases/download/v1.0-retrocade/a2600nano_retrocade.bin) |
-| Commodore 64 (C64Nano) | [C64Nano_Retrocade.bin](https://github.com/Papilio-Retrocade/C64Nano/releases/download/v2.9.7-retrocade/C64Nano_Retrocade.bin) |
+| Commodore 64 (C64Nano) | [C64Nano_Retrocade.bin](https://github.com/Papilio-Retrocade/C64Nano/releases/download/v2.9.13-retrocade/C64Nano_Retrocade.bin) (v2.9.13-retrocade) |
+
+If v2.9.13-retrocade gives you trouble, the [v2.9.7.1-retrocade](https://github.com/Papilio-Retrocade/C64Nano/releases/tag/v2.9.7.1-retrocade) release is the fallback.
 
 More core downloads will be added as Retrocade-ready releases become available. See [Core Compatibility](../cores/compatibility) for the status of other ports.
 

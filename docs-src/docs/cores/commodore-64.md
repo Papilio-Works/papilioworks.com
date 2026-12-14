@@ -17,7 +17,9 @@ Based on [C64Nano](https://github.com/Papilio-Retrocade/C64Nano) — ported to t
 
 ## Download
 
-Download the C64 bitstream for Papilio Retrocade: [C64Nano_Retrocade.bin](https://github.com/Papilio-Retrocade/C64Nano/releases/download/v2.9.7-retrocade/C64Nano_Retrocade.bin).
+Download the C64 bitstream for Papilio Retrocade: [C64Nano_Retrocade.bin](https://github.com/Papilio-Retrocade/C64Nano/releases/download/v2.9.13-retrocade/C64Nano_Retrocade.bin) (v2.9.13-retrocade).
+
+If you run into problems with it, [v2.9.7.1-retrocade](https://github.com/Papilio-Retrocade/C64Nano/releases/tag/v2.9.7.1-retrocade) is the fallback release.
 
 See [Load a Core](../getting-started/load-a-core) for instructions to program it with Papilio Loader.
 
@@ -50,9 +52,7 @@ Joystick button mapping for Xbox/PS4/PS5 will be added here. The C64 used a 1-bu
 
 ## Known Issues
 
-:::note[Content Coming Soon]
-Known issues and workarounds will be listed here as they are identified.
-:::
+**Disk loading:** Earlier releases hung at `SEARCHING FOR` when loading a `.d64` disk, because the 1541 drive ROM was read from flash with a clock that was too slow. This is fixed in v2.9.13-retrocade, and also in the v2.9.7.1-retrocade fallback release. If you are on v2.9.7-retrocade or older, update to one of these.
 
 ---
 

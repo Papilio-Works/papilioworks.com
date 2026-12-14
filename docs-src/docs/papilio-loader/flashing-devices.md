@@ -91,7 +91,7 @@ The **Board Status** panel shows whether the board is running the **bootloader**
 
 For a board that will not start, use the guided
 [Board Recovery page](https://papilioworks.com/board-recovery/) and
-**Install / Recover Board**. See [Troubleshooting](./troubleshooting).
+**Install / Recover Board**. See [Troubleshooting](./troubleshooting.md).
 
 ---
 
@@ -102,7 +102,7 @@ messages over USB, **Close Log** to release the USB log connection, and
 **Clear Log** to clear its output. Device messages may include their own timestamps.
 
 For cable-free debug output in the Desktop App, use the separate
-[WiFi Log Monitor](./wifi-log-monitor).
+[WiFi Log Monitor](./wifi-log-monitor.md).
 
 ---
 
@@ -110,7 +110,7 @@ For cable-free debug output in the Desktop App, use the separate
 
 Keep your favorite cores and firmware handy:
 
-**[Saved Files Library →](./saved-files-library)**
+**[Saved Files Library →](./saved-files-library.md)**
 
 ---
 

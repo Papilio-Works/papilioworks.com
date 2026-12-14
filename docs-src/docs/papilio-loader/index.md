@@ -51,11 +51,11 @@ display a warning.
 
 The Desktop App uses the same interface as the Web Edition and adds:
 
-- **[Saved Files Library](./saved-files-library)**: save without programming,
+- **[Saved Files Library](./saved-files-library.md)**: save without programming,
   load, filter, rename, edit descriptions, delete, and ZIP backup/import
-- **[WiFi Log Monitor](./wifi-log-monitor)**: inline and pop-out terminals with
+- **[WiFi Log Monitor](./wifi-log-monitor.md)**: inline and pop-out terminals with
   Stop, Reconnect, Clear, auto-scroll, and ANSI colors
-- **AI assistant support** through a built-in MCP server (see [API & Automation](./api-and-automation))
+- **AI assistant support** through a built-in MCP server (see [API & Automation](./api-and-automation.md))
 
 ![Current Electron desktop loader with save-to-library controls and WiFi log monitor](../../static/img/papilio-loader/loader-desktop.png)
 
@@ -71,7 +71,7 @@ A WiFi log pop-out can remain open while the main window is hidden.
 
 ## First-Time Setup of a New Board
 
-If your board is brand new, or you're recovering one, use the guided **[Board Recovery page](https://papilioworks.com/board-recovery/)**. Its four steps install the bootloader and FPGA-Companion, configure WiFi, install the Atari 2600 core, and load a demo ROM onto an SD card. See [Flash the Firmware](../getting-started/flash-firmware) for the steps.
+If your board is brand new, or you're recovering one, use the guided **[Board Recovery page](https://papilioworks.com/board-recovery/)**. Its four steps install the bootloader and FPGA-Companion, configure WiFi, install the Atari 2600 core, and load a demo ROM onto an SD card. See [Flash the Firmware](../getting-started/flash-firmware.md) for the steps.
 
 ---
 
@@ -79,7 +79,7 @@ If your board is brand new, or you're recovering one, use the guided **[Board Re
 
 Learn how to program your FPGA and ESP32:
 
-**[Flashing Devices →](./flashing-devices)**
+**[Flashing Devices →](./flashing-devices.md)**
 
 ---
 

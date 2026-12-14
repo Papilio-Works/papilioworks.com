@@ -92,7 +92,7 @@ archives are reported rather than silently skipped.
 
 Watch live debug output from your device over WiFi:
 
-**[WiFi Log Monitor →](./wifi-log-monitor)**
+**[WiFi Log Monitor →](./wifi-log-monitor.md)**
 
 ---
 

@@ -92,7 +92,7 @@ broadcast traffic even when internet access works.
 
 Connect the desktop loader to your AI assistant through its local MCP server:
 
-**[API & Automation →](./api-and-automation)**
+**[API & Automation →](./api-and-automation.md)**
 
 ---
 

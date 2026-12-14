@@ -11,13 +11,13 @@ A **core** is the FPGA design that recreates a system, such as the Atari 2600 or
 
 A core is saved in the FPGA's flash, so it stays loaded when you power the board off. To play a different system, load that system's core the same way.
 
-See [Core Compatibility](../cores/compatibility) for the cores that are available and how well each one works.
+See [Core Compatibility](../cores/compatibility.md) for the cores that are available and how well each one works.
 
 ---
 
 ## Easiest: Use the Getting Started Flasher
 
-If you followed the [browser-based setup](./flash-firmware#recommended-browser-based-setup), the page already installed the Atari 2600 core for you. You only need this page to load a different core later.
+If you followed the [browser-based setup](./flash-firmware.md#recommended-browser-based-setup), the page already installed the Atari 2600 core for you. You only need this page to load a different core later.
 
 ---
 
@@ -32,7 +32,7 @@ Download a Retrocade-ready `.bin` bitstream for the core you want to load:
 
 If v2.9.13-retrocade gives you trouble, the [v2.9.7.1-retrocade](https://github.com/Papilio-Retrocade/C64Nano/releases/tag/v2.9.7.1-retrocade) release is the fallback.
 
-More core downloads will be added as Retrocade-ready releases become available. See [Core Compatibility](../cores/compatibility) for the status of other ports.
+More core downloads will be added as Retrocade-ready releases become available. See [Core Compatibility](../cores/compatibility.md) for the status of other ports.
 
 ---
 
@@ -50,7 +50,7 @@ More core downloads will be added as Retrocade-ready releases become available. 
 Papilio Loader needs Gowin's headerless **Binary File** (`.bin`) export. Files ending in `.fs` are not supported.
 :::
 
-For more detail on each option, see [Flashing Devices](../papilio-loader/flashing-devices).
+For more detail on each option, see [Flashing Devices](../papilio-loader/flashing-devices.md).
 
 ---
 
@@ -61,7 +61,7 @@ After the core starts:
 - The HDMI output shows the core's startup screen or ROM browser.
 - The on-screen menu matches the core you loaded.
 
-If nothing appears, see [Common Issues](../troubleshooting/common-issues).
+If nothing appears, see [Common Issues](../troubleshooting/common-issues.md).
 
 ---
 
@@ -69,7 +69,7 @@ If nothing appears, see [Common Issues](../troubleshooting/common-issues).
 
 Core is loaded. Now set up your SD card with ROMs:
 
-**[Set Up Your SD Card →](./sd-card-setup)**
+**[Set Up Your SD Card →](./sd-card-setup.md)**
 
 ---
 

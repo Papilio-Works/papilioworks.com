@@ -25,13 +25,13 @@ This FAQ will be populated from real support questions as they come in. Check ba
 - Confirm you're powering the board through the ESP32-S3 SuperMini's USB-C port, not the Tang Primer 20K's USB
 
 **FPGA-Companion OSD appears but no core loaded**
-- Load a core bitfile — see [Load a Core](../getting-started/load-a-core)
+- Load a core bitfile — see [Load a Core](../getting-started/load-a-core.md)
 
 **How do I switch to a different system?**
-- Program that system's core with Papilio Loader — see [Load a Core](../getting-started/load-a-core). The on-screen menu does not switch cores
+- Program that system's core with Papilio Loader — see [Load a Core](../getting-started/load-a-core.md). The on-screen menu does not switch cores
 
 **The board won't start or won't respond**
-- See [A Board That Won't Start](../papilio-loader/troubleshooting#a-board-that-wont-start)
+- See [A Board That Won't Start](../papilio-loader/troubleshooting.md#a-board-that-wont-start)
 
 ---
 
@@ -50,7 +50,7 @@ This FAQ will be populated from real support questions as they come in. Check ba
 ## Controller Issues
 
 **Bluetooth controller won't pair**
-- Put controller in **pairing mode** (not just powered on), and keep it there for up to 15 seconds: the board looks for new controllers every 15 seconds — see [Pair Your Controller](../getting-started/pair-your-controller)
+- Put controller in **pairing mode** (not just powered on), and keep it there for up to 15 seconds: the board looks for new controllers every 15 seconds — see [Pair Your Controller](../getting-started/pair-your-controller.md)
 
 **Controller disconnects during gameplay**
 - Try moving closer to the board

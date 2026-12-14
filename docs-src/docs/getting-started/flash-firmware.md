@@ -122,7 +122,7 @@ If you see nothing on screen, check that the HDMI cable is connected to the **Re
 
 Firmware is installed. Now push a game core to the FPGA:
 
-**[Load a Core →](./load-a-core)**
+**[Load a Core →](./load-a-core.md)**
 
 ---
 

@@ -51,9 +51,9 @@ Pinout diagrams, connector descriptions, and power consumption data will be adde
 :::
 
 See detailed pages for each board:
-- [Retrocade Daughterboard](./retrocade-board)
-- [Tang Primer 20K](./tang-primer-20k)
-- [ESP32-S3 SuperMini](./esp32-s3-supermini)
+- [Retrocade Daughterboard](./retrocade-board.md)
+- [Tang Primer 20K](./tang-primer-20k.md)
+- [ESP32-S3 SuperMini](./esp32-s3-supermini.md)
 
 ---
 

@@ -139,7 +139,7 @@ In order of importance, it:
 3. **Shows the on-screen menu (OSD).** Pick ROMs and adjust settings from your TV with your controller.
 4. **Recognizes the running core** and shows the menu and controls that match it.
 
-The Companion does not program the FPGA or switch cores. The core on the FPGA is whichever one you last programmed with Papilio Loader. See [Core Compatibility](../cores/compatibility) for the available cores and their status.
+The Companion does not program the FPGA or switch cores. The core on the FPGA is whichever one you last programmed with Papilio Loader. See [Core Compatibility](../cores/compatibility.md) for the available cores and their status.
 
 Source: [https://github.com/Papilio-Retrocade/FPGA-Companion](https://github.com/Papilio-Retrocade/FPGA-Companion)
 
@@ -161,7 +161,7 @@ Papilio Loader is the tool you use on your computer to put software on the board
 
 **Get a Retrocade:** [Papilio Retrocade on Tindie](https://www.tindie.com/products/44523/)
 
-> **For now, you supply the Tang Primer 20K core module.** Buy it directly from Sipeed's official AliExpress store; see [Tang Primer 20K: Where to Buy](../hardware/tang-primer-20k#where-to-buy) for exactly which board to get. The Retrocade board and the ESP32-S3 SuperMini are included.
+> **For now, you supply the Tang Primer 20K core module.** Buy it directly from Sipeed's official AliExpress store; see [Tang Primer 20K: Where to Buy](../hardware/tang-primer-20k.md#where-to-buy) for exactly which board to get. The Retrocade board and the ESP32-S3 SuperMini are included.
 
 ---
 
@@ -178,16 +178,16 @@ Papilio Loader is the tool you use on your computer to put software on the board
 
 ## Setup Overview
 
-1. **[Flash the firmware](./flash-firmware)** — install FPGA-Companion on the ESP32-S3 *(one time only)*
-2. **[Load a core](./load-a-core)** — program the A2600 or C64 bitstream onto the FPGA with Papilio Loader
-3. **[Set up your SD card](./sd-card-setup)** — format FAT32, create folders, copy ROMs
-4. **[Pair your controller](./pair-your-controller)** — connect your Xbox/PS4/PS5 gamepad over BLE
+1. **[Flash the firmware](./flash-firmware.md)** — install FPGA-Companion on the ESP32-S3 *(one time only)*
+2. **[Load a core](./load-a-core.md)** — program the A2600 or C64 bitstream onto the FPGA with Papilio Loader
+3. **[Set up your SD card](./sd-card-setup.md)** — format FAT32, create folders, copy ROMs
+4. **[Pair your controller](./pair-your-controller.md)** — connect your Xbox/PS4/PS5 gamepad over BLE
 5. Connect HDMI, power the board through the ESP32-S3 SuperMini's USB-C port, navigate the OSD menu, and play
 
 ---
 
 :::tip[Start Here]
-If you're reading this on a freshly opened box, start with **[Flash the Firmware →](./flash-firmware)**
+If you're reading this on a freshly opened box, start with **[Flash the Firmware →](./flash-firmware.md)**
 :::
 
 ---

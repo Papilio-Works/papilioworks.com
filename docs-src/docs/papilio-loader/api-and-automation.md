@@ -45,7 +45,7 @@ The server only accepts connections from your own computer, so other machines on
 
 Something not working?
 
-**[Troubleshooting →](./troubleshooting)**
+**[Troubleshooting →](./troubleshooting.md)**
 
 ---
 

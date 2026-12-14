@@ -101,7 +101,7 @@ ROM files are copyrighted. You'll need to source your own. Many classic games ha
 
 SD card is ready. Now pair your Bluetooth gamepad:
 
-**[Pair Your Controller →](./pair-your-controller)**
+**[Pair Your Controller →](./pair-your-controller.md)**
 
 ---
 

@@ -21,7 +21,7 @@ Download the C64 bitstream for Papilio Retrocade: [C64Nano_Retrocade.bin](https:
 
 If you run into problems with it, [v2.9.7.1-retrocade](https://github.com/Papilio-Retrocade/C64Nano/releases/tag/v2.9.7.1-retrocade) is the fallback release.
 
-See [Load a Core](../getting-started/load-a-core) for instructions to program it with Papilio Loader.
+See [Load a Core](../getting-started/load-a-core.md) for instructions to program it with Papilio Loader.
 
 ---
 

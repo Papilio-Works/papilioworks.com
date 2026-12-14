@@ -72,7 +72,7 @@ Software resets don't restart the FPGA chip. If the picture is frozen or garbled
 | Import reports a missing file or invalid archive | Use a Papilio library export, not an arbitrary ZIP. Incomplete archives are rejected without importing only part of the library. |
 | Saving fails before programming | Correct the filename or storage error and retry. Loader does not start programming when the requested save fails. |
 | WiFi monitor is listening but shows no logs | Check the same-network connection, device logging, UDP 7777 firewall rule, and router client isolation. |
-| WiFi monitor reports an error | Resolve the listener/firewall error, then click **Reconnect**. See [WiFi Log Monitor](./wifi-log-monitor). |
+| WiFi monitor reports an error | Resolve the listener/firewall error, then click **Reconnect**. See [WiFi Log Monitor](./wifi-log-monitor.md). |
 | Stopping one log view leaves another running | This is intentional. Inline and pop-out monitors have independent subscriptions. Stop both to release the UDP socket. |
 
 ---

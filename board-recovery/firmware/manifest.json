@@ -9,7 +9,7 @@
     "companionApp": "https://github.com/Papilio-Retrocade/FPGA-Companion/releases/download/v2.2.6/fpga_companion-v2.2.6.bin",
     "companionMigration": "https://github.com/Papilio-Retrocade/FPGA-Companion/releases/download/v2.2.6/papilio-migration-v2.2.6-merged.bin"
   },
-  "fetchedAt": "2026-12-13T22:30:42.882Z",
+  "fetchedAt": "2026-12-14T03:11:13.798Z",
   "components": {
     "bootloader": {
       "name": "Papilio ESP Bootloader",

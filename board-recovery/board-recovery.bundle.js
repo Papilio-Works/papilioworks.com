@@ -9936,6 +9936,91 @@ function detectBinaryImageType(data) {
   return "unknown";
 }
 
+// ../../packages/flasher-core/dist/gowin-fs.js
+var CHAR_0 = 48;
+var CHAR_1 = 49;
+var CHAR_SLASH = 47;
+var CHAR_LF = 10;
+var CHAR_CR = 13;
+var CHAR_SPACE = 32;
+var CHAR_TAB = 9;
+var MAX_FS_TEXT_LENGTH = 2097152 * 8 * 2;
+function isSpace(c) {
+  return c === CHAR_SPACE || c === CHAR_TAB || c === CHAR_CR;
+}
+function isGowinFsText(data) {
+  let i = 0;
+  if (data.length >= 3 && data[0] === 239 && data[1] === 187 && data[2] === 191)
+    i = 3;
+  while (i < data.length && (isSpace(data[i]) || data[i] === CHAR_LF))
+    i++;
+  if (i >= data.length)
+    return false;
+  const c = data[i];
+  if (c === CHAR_SLASH)
+    return i + 1 < data.length && data[i + 1] === CHAR_SLASH;
+  return c === CHAR_0 || c === CHAR_1;
+}
+function parseGowinFs(input) {
+  const data = typeof input === "string" ? new TextEncoder().encode(input) : input;
+  if (data.length > MAX_FS_TEXT_LENGTH) {
+    throw new Error(`The .fs file is too large (${data.length} characters).`);
+  }
+  const out = new Uint8Array(Math.ceil(data.length / 8));
+  let outLength = 0;
+  let current = 0;
+  let bitCount = 0;
+  let line = 1;
+  let lineStart = true;
+  let inComment = false;
+  let i = 0;
+  if (data.length >= 3 && data[0] === 239 && data[1] === 187 && data[2] === 191)
+    i = 3;
+  for (; i < data.length; i++) {
+    const c = data[i];
+    if (c === CHAR_LF) {
+      line++;
+      lineStart = true;
+      inComment = false;
+      continue;
+    }
+    if (inComment)
+      continue;
+    if (isSpace(c))
+      continue;
+    if (lineStart && c === CHAR_SLASH) {
+      if (i + 1 < data.length && data[i + 1] === CHAR_SLASH) {
+        inComment = true;
+        continue;
+      }
+    }
+    lineStart = false;
+    if (c !== CHAR_0 && c !== CHAR_1) {
+      throw new Error(`Line ${line} of the .fs file has a character other than 0 or 1, so it isn't a Gowin bitstream.`);
+    }
+    current = current << 1 | c - CHAR_0;
+    bitCount++;
+    if (bitCount === 8) {
+      out[outLength++] = current;
+      current = 0;
+      bitCount = 0;
+    }
+  }
+  if (bitCount !== 0) {
+    throw new Error(`The .fs file has ${outLength * 8 + bitCount} bits, which isn't a whole number of bytes.`);
+  }
+  if (outLength === 0) {
+    throw new Error("The .fs file has no bitstream data.");
+  }
+  return out.slice(0, outLength);
+}
+function normalizeFpgaImage(data) {
+  return isGowinFsText(data) ? parseGowinFs(data) : data;
+}
+function isFpgaBitstreamFilename(name) {
+  return /\.(bin|fs)$/i.test(name);
+}
+
 // ../../packages/loader-ui/src/dom.js
 function makeLogger(logEl) {
   return function log(line, kind) {
@@ -10358,9 +10443,17 @@ function initFlashPage(doc = document) {
   });
   els.fpgaFile.addEventListener("change", async () => {
     const file = els.fpgaFile.files[0];
-    els.fpgaFileLabel.textContent = file ? file.name : "Choose bitstream .bin\u2026";
-    fpgaImageType = file ? detectBinaryImageType(new Uint8Array(await file.arrayBuffer())) : null;
-    if (file && fpgaImageType !== "fpga") setStatus(els.statusFpga, "Selected file is not a Gowin FPGA bitstream.", "error");
+    els.fpgaFileLabel.textContent = file ? file.name : "Choose bitstream .fs or .bin\u2026";
+    fpgaImageType = null;
+    if (file) {
+      try {
+        fpgaImageType = detectBinaryImageType(await readFpgaFile(file));
+        if (fpgaImageType !== "fpga") setStatus(els.statusFpga, "Selected file is not a Gowin FPGA bitstream.", "error");
+      } catch (err2) {
+        fpgaImageType = "unknown";
+        setStatus(els.statusFpga, err2.message, "error");
+      }
+    }
     updateFlashFpgaEnabled();
   });
   els.fpgaTarget.addEventListener("change", updateFlashFpgaEnabled);
@@ -10379,10 +10472,13 @@ function initFlashPage(doc = document) {
     if (els.btnFlashA2600) els.btnFlashA2600.disabled = !(hasTransport && bundledA2600Core);
     if (els.btnLoadRom) els.btnLoadRom.disabled = !(deviceIp && bundledA2600Rom);
   }
+  async function readFpgaFile(file) {
+    return normalizeFpgaImage(new Uint8Array(await file.arrayBuffer()));
+  }
   function validateFpgaFileTarget(file, target) {
     if (!file || target === "/fpga-recover") return null;
-    if (!/\.bin$/i.test(file.name)) {
-      return 'Only .bin (Gowin "Binary File") bitstreams are supported right now \u2014 .fs files are not yet parsed by the firmware.';
+    if (!isFpgaBitstreamFilename(file.name)) {
+      return 'Choose a Gowin bitstream: a .fs file or a .bin ("Binary File") export.';
     }
     return null;
   }
@@ -10645,8 +10741,8 @@ function initFlashPage(doc = document) {
     updateFpgaProgress(0, 1);
     setStatus(els.statusFpga, "Uploading to board\u2026");
     try {
-      const body = isRecovery ? new ArrayBuffer(0) : await file.arrayBuffer();
-      if (!isRecovery && detectBinaryImageType(new Uint8Array(body)) !== "fpga") {
+      const body = isRecovery ? new Uint8Array(0) : await readFpgaFile(file);
+      if (!isRecovery && detectBinaryImageType(body) !== "fpga") {
         setStatus(els.statusFpga, "Selected file is not a Gowin FPGA bitstream.", "error");
         return;
       }
@@ -10663,7 +10759,7 @@ function initFlashPage(doc = document) {
         const serialTarget = SERIAL_FPGA_TARGET[target];
         if (!serialTarget) throw new Error("This target has no USB serial equivalent yet \u2014 use WiFi OTA.");
         setStatus(els.statusFpga, "Flashing over USB serial (slower than WiFi)\u2026");
-        await flashFpgaOverSerial(serialPort, reader, serialTarget, new Uint8Array(body), updateFpgaProgress);
+        await flashFpgaOverSerial(serialPort, reader, serialTarget, body, updateFpgaProgress);
         await resumeAppAfterFpga();
         log("FPGA write complete; user app resume requested.");
         usedPath = "serial";

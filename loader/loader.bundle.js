@@ -9872,6 +9872,136 @@ function isFpgaBitstreamFilename(name) {
   return /\.(bin|fs)$/i.test(name);
 }
 
+// ../../packages/flasher-core/dist/system-roms.js
+var KB = 1024;
+var SYSTEM_ROM_SLOTS = [
+  {
+    id: "ks31",
+    group: "Amiga (NanoMig)",
+    label: "Kickstart 3.1",
+    addr: 4194304,
+    sizes: [512 * KB],
+    check: "kickstart",
+    help: "512 KB, the default. Decrypted ROM only.",
+    want: "Kickstart v3.1 rev 40.63 (A500/A600/A2000), 512 KB, decrypted."
+  },
+  {
+    id: "ks13",
+    group: "Amiga (NanoMig)",
+    label: "Kickstart 1.3",
+    addr: 7340032,
+    sizes: [256 * KB, 512 * KB],
+    check: "kickstart",
+    copies: { [256 * KB]: [7602176] },
+    help: "256 KB (written twice, as NanoMig expects) or the 512 KB HDD-boot ROM.",
+    want: "Kickstart v1.3 rev 34.5 (A500/A1000/A2000), 256 KB, or the 512 KB HDD-boot 1.3."
+  },
+  {
+    id: "ks32",
+    group: "Amiga (NanoMig)",
+    label: "Kickstart 3.2",
+    addr: 7864320,
+    sizes: [512 * KB],
+    check: "kickstart",
+    help: "512 KB.",
+    want: "Kickstart v3.2, 512 KB, decrypted."
+  },
+  {
+    id: "mac",
+    group: "Macintosh (NanoMac)",
+    label: "Mac Plus ROM",
+    addr: 4718592,
+    sizes: [128 * KB],
+    check: "macplus",
+    help: "128 KB plusrom.bin.",
+    want: 'Mac Plus ROM (plusrom.bin), 128 KB. Version 3 "Loud Harmonicas" (4D1F8172) is the usual one.'
+  },
+  {
+    id: "tos-st",
+    group: "Atari ST (MiSTeryNano)",
+    label: "TOS, ST (e.g. 1.04)",
+    addr: 1048576,
+    sizes: [192 * KB, 256 * KB],
+    check: "none",
+    help: "192 KB TOS or 256 KB EmuTOS.",
+    want: "Atari TOS 1.04 for the ST (192 KB), or EmuTOS 256 KB (free)."
+  },
+  {
+    id: "tos-ste",
+    group: "Atari ST (MiSTeryNano)",
+    label: "TOS, STE (e.g. 1.62)",
+    addr: 1310720,
+    sizes: [192 * KB, 256 * KB],
+    check: "none",
+    help: "192 KB TOS or 256 KB EmuTOS.",
+    want: "Atari TOS 1.62 for the STE (192 KB), or EmuTOS 256 KB (free)."
+  },
+  {
+    id: "tos-st2",
+    group: "Atari ST (MiSTeryNano)",
+    label: "TOS, secondary ST (e.g. 2.06)",
+    addr: 1572864,
+    sizes: [192 * KB, 256 * KB],
+    check: "none",
+    help: "Optional second ST ROM.",
+    want: "Atari TOS 2.06, 256 KB. Optional second ROM."
+  },
+  {
+    id: "tos-ste2",
+    group: "Atari ST (MiSTeryNano)",
+    label: "TOS, secondary STE (e.g. 2.06)",
+    addr: 1835008,
+    sizes: [192 * KB, 256 * KB],
+    check: "none",
+    help: "Optional second STE ROM.",
+    want: "Atari TOS 2.06, 256 KB. Optional second ROM."
+  },
+  {
+    id: "c64-dolphin",
+    group: "Commodore 64 (C64Nano) 1541 DOS",
+    label: "Dolphin DOS 2",
+    addr: 2097152,
+    sizes: [32 * KB],
+    check: "none",
+    help: "32 KB, the default drive ROM.",
+    want: "Dolphin DOS 2.0 for the 1541, 32 KB. The default drive ROM."
+  },
+  {
+    id: "c64-cbm",
+    group: "Commodore 64 (C64Nano) 1541 DOS",
+    label: "CBM DOS 2.6",
+    addr: 2146304,
+    sizes: [16 * KB],
+    check: "none",
+    help: "16 KB, the stock 1541 ROM.",
+    want: "Commodore 1541 DOS 2.6 (CBM DOS), 16 KB."
+  },
+  {
+    id: "c64-speed",
+    group: "Commodore 64 (C64Nano) 1541 DOS",
+    label: "SpeedDOS Plus",
+    addr: 2179072,
+    sizes: [16 * KB],
+    check: "none",
+    help: "16 KB, optional.",
+    want: "SpeedDOS Plus for the 1541, 16 KB. Optional."
+  },
+  {
+    id: "c64-jiffy",
+    group: "Commodore 64 (C64Nano) 1541 DOS",
+    label: "JiffyDOS",
+    addr: 2211840,
+    sizes: [16 * KB],
+    check: "none",
+    help: "16 KB, optional.",
+    want: "JiffyDOS 1541 ROM, 16 KB. Optional."
+  }
+];
+
+// ../../packages/flasher-core/dist/rom-detect.js
+var KB2 = 1024;
+var CANDIDATE_SIZES = /* @__PURE__ */ new Set([16 * KB2, 32 * KB2, 128 * KB2, 192 * KB2, 256 * KB2, 512 * KB2]);
+
 // ../../packages/loader-ui/src/dom.js
 function makeLogger(logEl) {
   return function log(line, kind) {

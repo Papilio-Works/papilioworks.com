@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-22T17:10:57.963Z",
+  "cores": [
+    {
+      "id": "c64",
+      "available": true,
+      "release": "v2.9.13-retrocade",
+      "publishedAt": "2026-12-14T04:03:24Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/C64Nano/releases/tag/v2.9.13-retrocade",
+      "fileName": "c64-v2.9.13-retrocade.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "2c8790bc4797a3f045811326124e6add7fcf1312c71fb45cc3f6f16a6eaeabd4"
+    },
+    {
+      "id": "amiga",
+      "available": true,
+      "release": "v0.2-retrocade",
+      "publishedAt": "2026-12-21T23:45:50Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/NanoMig/releases/tag/v0.2-retrocade",
+      "fileName": "amiga-v0.2-retrocade.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "088f2ebd3d0ed5cca6988c0534aa15516f7358b0108de0f2b42b2028a6887aa2"
+    },
+    {
+      "id": "atarist",
+      "available": true,
+      "release": "v0.2.0-retrocade",
+      "publishedAt": "2026-12-22T00:35:49Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/MiSTeryNano/releases/tag/v0.2.0-retrocade",
+      "fileName": "atarist-v0.2.0-retrocade.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "32857ba72f4fa92bb834bdb1f64c0e09a4a9226652ef2863da6a48087e3305ba"
+    },
+    {
+      "id": "macplus",
+      "available": true,
+      "release": "v0.2-retrocade",
+      "publishedAt": "2026-12-21T23:45:54Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/NanoMac/releases/tag/v0.2-retrocade",
+      "fileName": "macplus-v0.2-retrocade.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "7c5182f01fb2806bbd080e8206ce155bbf60eca15efb2377a9657dc076db317b"
+    },
+    {
+      "id": "apple2",
+      "available": true,
+      "release": "v1.5-retrocade",
+      "publishedAt": "2026-12-20T00:46:06Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/NanoApple2/releases/tag/v1.5-retrocade",
+      "fileName": "apple2-v1.5-retrocade.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "37a40b9f8983ebf1834a28c0493bd09dec2395b01672ff6b51a7cdd73893363c"
+    },
+    {
+      "id": "trs80",
+      "available": true,
+      "release": "v0.1-retrocade",
+      "publishedAt": "2026-12-20T00:24:32Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/TRS80Nano/releases/tag/v0.1-retrocade",
+      "fileName": "trs80-v0.1-retrocade.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "684e6096cf4682b86c11ccab020069618d23b8b72f28e5acb6a14e913a73664e"
+    },
+    {
+      "id": "a2600",
+      "available": true,
+      "release": "v1.0-retrocade",
+      "publishedAt": "2026-10-04T04:50:40Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/A2600Nano/releases/tag/v1.0-retrocade",
+      "fileName": "a2600-v1.0-retrocade.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "3e634de0d14bafe698a02e561ce0a4fbd38064e1c14965d51be728ff96bb8fa2"
+    },
+    {
+      "id": "snes",
+      "available": true,
+      "release": "v0.1-retrocade",
+      "publishedAt": "2026-12-22T04:06:45Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/snescore/releases/tag/v0.1-retrocade",
+      "fileName": "snes-v0.1-retrocade.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "e6e09ee059adad9c27edcd5b81bd2878bfb57b10a6af784a95317cf18e1ffab1"
+    },
+    {
+      "id": "nes",
+      "available": true,
+      "release": "v0.1.0-retrocade",
+      "publishedAt": "2026-12-22T04:20:12Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/nestang/releases/tag/v0.1.0-retrocade",
+      "fileName": "nes-v0.1.0-retrocade.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "1bdb5bc009fb4e3ceaef92d2f51ec4736d53456351b470e6af811bb10a0ae754"
+    }
+  ]
+}

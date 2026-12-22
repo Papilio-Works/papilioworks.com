@@ -10002,6 +10002,10 @@ var SYSTEM_ROM_SLOTS = [
 var KB2 = 1024;
 var CANDIDATE_SIZES = /* @__PURE__ */ new Set([16 * KB2, 32 * KB2, 128 * KB2, 192 * KB2, 256 * KB2, 512 * KB2]);
 
+// ../../packages/flasher-core/dist/game-detect.js
+var KB3 = 1024;
+var MAC_FLOPPY_SIZES = /* @__PURE__ */ new Set([400 * KB3, 800 * KB3]);
+
 // ../../packages/loader-ui/src/dom.js
 function makeLogger(logEl) {
   return function log(line, kind) {

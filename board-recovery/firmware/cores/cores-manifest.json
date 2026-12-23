@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T18:38:21.404Z",
+  "generatedAt": "2026-12-23T19:01:48.556Z",
   "cores": [
     {
       "id": "c64",
@@ -111,6 +111,105 @@
       "format": "bin",
       "size": 907418,
       "sha256": "1bdb5bc009fb4e3ceaef92d2f51ec4736d53456351b470e6af811bb10a0ae754"
+    },
+    {
+      "id": "arcade:pacman",
+      "available": true,
+      "release": "v0.2.0",
+      "publishedAt": "2026-12-23T18:28:48Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/ArcadeNano/releases/tag/v0.2.0",
+      "fileName": "arcade_pacman-v0.2.0.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "62970d2b896a08ed65fde055a700c61e67b1d06595214390884cd98bbb0e7d75"
+    },
+    {
+      "id": "arcade:galaga",
+      "available": true,
+      "release": "v0.2.0",
+      "publishedAt": "2026-12-23T18:28:48Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/ArcadeNano/releases/tag/v0.2.0",
+      "fileName": "arcade_galaga-v0.2.0.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "9acf080927f9eb59b8bb2509136ed3a2b54acd882cbe6d175597b06e435661c6"
+    },
+    {
+      "id": "arcade:galaxian",
+      "available": true,
+      "release": "v0.2.0",
+      "publishedAt": "2026-12-23T18:28:48Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/ArcadeNano/releases/tag/v0.2.0",
+      "fileName": "arcade_galaxian-v0.2.0.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "9705358e1a0e3d0d9b63d09c6079809b898b554ca2c9c0eb69ef6e6064f4f312"
+    },
+    {
+      "id": "arcade:invaders",
+      "available": true,
+      "release": "v0.2.0",
+      "publishedAt": "2026-12-23T18:28:48Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/ArcadeNano/releases/tag/v0.2.0",
+      "fileName": "arcade_invaders-v0.2.0.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "03f8ba7fc1a0e848d3995cccf0220ba3d4313504bc464a282c779d9a3f66979f"
+    },
+    {
+      "id": "arcade:centiped",
+      "available": true,
+      "release": "v0.2.0",
+      "publishedAt": "2026-12-23T18:28:48Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/ArcadeNano/releases/tag/v0.2.0",
+      "fileName": "arcade_centiped-v0.2.0.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "67337362d73e43e082d1b92cd8ddd4311f054a6951c27cbe3a1a870bbce69a6f"
+    },
+    {
+      "id": "arcade:scramble",
+      "available": true,
+      "release": "v0.2.0",
+      "publishedAt": "2026-12-23T18:28:48Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/ArcadeNano/releases/tag/v0.2.0",
+      "fileName": "arcade_scramble-v0.2.0.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "e4e4ce89d18b616b42a133d849e22a13bb43ee20cceb684187dd61fa310f9639"
+    },
+    {
+      "id": "arcade:amidar",
+      "available": true,
+      "release": "v0.2.0",
+      "publishedAt": "2026-12-23T18:28:48Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/ArcadeNano/releases/tag/v0.2.0",
+      "fileName": "arcade_amidar-v0.2.0.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "57af60102ac90578276b804b3f09673ba83dadef11015badcb572b2f4cab89d7"
+    },
+    {
+      "id": "arcade:frogger",
+      "available": true,
+      "release": "v0.2.0",
+      "publishedAt": "2026-12-23T18:28:48Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/ArcadeNano/releases/tag/v0.2.0",
+      "fileName": "arcade_frogger-v0.2.0.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "ac2cb7fbccdbb1068a7c025a110afa32c02adc387a43f491c0f98dbbd3b2002b"
+    },
+    {
+      "id": "arcade:scobra",
+      "available": true,
+      "release": "v0.2.0",
+      "publishedAt": "2026-12-23T18:28:48Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/ArcadeNano/releases/tag/v0.2.0",
+      "fileName": "arcade_scobra-v0.2.0.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "6516cd88c09fd6f3d9008b4d7a2c7bd4a683470ea5b6ad35d0be32c2941575b7"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T16:49:33.866Z",
+  "generatedAt": "2026-12-23T16:50:26.773Z",
   "cores": [
     {
       "id": "c64",
@@ -89,6 +89,17 @@
       "format": "bin",
       "size": 907418,
       "sha256": "e6e09ee059adad9c27edcd5b81bd2878bfb57b10a6af784a95317cf18e1ffab1"
+    },
+    {
+      "id": "pce",
+      "available": true,
+      "release": "v0.1-retrocade",
+      "publishedAt": "2026-12-23T16:47:42Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/PCENano/releases/tag/v0.1-retrocade",
+      "fileName": "pce-v0.1-retrocade.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "92aff6ad13df10206496c903b89f4f93a13e1fad55ba82aa34194efba7af1cca"
     },
     {
       "id": "nes",

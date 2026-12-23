@@ -40,6 +40,7 @@ const sidebars = {
       items: [
         'cores/atari-2600',
         'cores/commodore-64',
+        'cores/pc-engine',
         'cores/snes',
         'cores/nes',
         'cores/compatibility',

@@ -10355,6 +10355,9 @@ function planRomFolder(files) {
 var KB3 = 1024;
 var MAC_FLOPPY_SIZES = /* @__PURE__ */ new Set([400 * KB3, 800 * KB3]);
 
+// ../../packages/flasher-core/dist/game-zip.js
+var MAX_ZIP_GAME_BYTES = 64 * 1024 * 1024;
+
 // ../../packages/loader-ui/src/dom.js
 function makeLogger(logEl) {
   return function log(line, kind) {

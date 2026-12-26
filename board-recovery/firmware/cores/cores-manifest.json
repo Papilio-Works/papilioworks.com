@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T18:17:44.347Z",
+  "generatedAt": "2026-12-26T01:15:06.008Z",
   "cores": [
     {
       "id": "c64",
@@ -100,6 +100,17 @@
       "format": "bin",
       "size": 907418,
       "sha256": "92aff6ad13df10206496c903b89f4f93a13e1fad55ba82aa34194efba7af1cca"
+    },
+    {
+      "id": "megadrive",
+      "available": true,
+      "release": "v0.1.0",
+      "publishedAt": "2026-12-24T00:27:09Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/MegaDriveNano/releases/tag/v0.1.0",
+      "fileName": "megadrive-v0.1.0.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "ab36027002ee56be75bd46cf4a8f6d05cd0a3146522e424c9449aa3b64dd61b1"
     },
     {
       "id": "nes",

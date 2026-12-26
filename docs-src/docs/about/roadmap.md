@@ -43,6 +43,7 @@ What's working, what's coming, and what's planned for the Papilio Retrocade ecos
 | A2600 (Atari 2600) | ✓ Working |
 | C64 (Commodore 64) | ✓ Working |
 | PCE (PC Engine / TurboGrafx-16) | ✓ Working (first release, v0.1) |
+| Mega Drive / Genesis (MegaDriveNano) | ✓ Working (first release, v0.1.0) |
 | SNES (SNESTang) | 🔧 In Progress |
 | NES (NESTang) | 🔧 In Progress |
 | Game Boy / GBA | 🔍 Investigating |

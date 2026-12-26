@@ -51,6 +51,7 @@ Create these folders at the root of the SD card:
 ├── a2600/          ← Atari 2600 ROMs (.bin, .a26)
 ├── c64/            ← Commodore 64 ROMs (.d64, .prg, .crt)
 ├── roms/pce/       ← PC Engine / SuperGrafx games (.pce, .sgx)
+├── roms/megadrive/ ← Mega Drive / Genesis games (.md, .gen)
 ├── snes/           ← SNES ROMs (.sfc, .smc)  [for when SNESTang is ready]
 └── nes/            ← NES ROMs (.nes)          [for when NESTang is ready]
 ```
@@ -70,6 +71,7 @@ Drop your ROM files into the appropriate folder:
 | Atari 2600 | `/a2600/` | `.bin`, `.a26` |
 | Commodore 64 | `/c64/` | `.d64`, `.prg`, `.crt`, `.tap` |
 | PC Engine / TurboGrafx-16 | `/roms/pce/` | `.pce`, `.sgx` |
+| Sega Mega Drive / Genesis | `/roms/megadrive/` | `.md`, `.gen` (rename `.bin` to `.md`) |
 | SNES | `/snes/` | `.sfc`, `.smc` |
 | NES | `/nes/` | `.nes` |
 

@@ -44,7 +44,7 @@ What's working, what's coming, and what's planned for the Papilio Retrocade ecos
 | C64 (Commodore 64) | ✓ Working |
 | PCE (PC Engine / TurboGrafx-16) | ✓ Working (first release, v0.1) |
 | Mega Drive / Genesis (MegaDriveNano) | ✓ Working (first release, v0.1.0) |
-| SNES (SNESTang) | 🔧 In Progress |
+| SNES (SNESTang) | 🔧 Early release (v0.1), DDR3 test version available |
 | NES (NESTang) | 🔧 In Progress |
 | Game Boy / GBA | 🔍 Investigating |
 | Atari ST / Amiga | 🔍 Investigating (Atari ST port paused; depends on harbaum) |

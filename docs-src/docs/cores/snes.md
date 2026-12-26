@@ -7,19 +7,34 @@ sidebar_position: 3
 
 # Super Nintendo (SNESTang)
 
-**Status: In Progress**
+**Status: Available, early release**
 
-The SNES core targets full compatibility with the Super Nintendo Entertainment System (1990) — including Mode 7, SuperFX, and all official mappers.
+Based on [SNESTang](https://github.com/nand2mario/snestang) by nand2mario and the MiSTle port, running on the Retrocade. Load it from the [Cores page](https://papilioworks.com/cores/), then pick an `.sfc` or `.smc` file. You supply your own game files.
 
-Based on [SNESTang](https://github.com/nand2mario/snestang) by nand2mario — being ported to the Retrocade.
+Mode 7 works. Games with the DSP chip, such as Super Mario Kart and Pilotwings, start on the DDR3 version and haven't been checked on the SDRAM release yet. SuperFX games are not supported yet.
 
 ---
 
-:::note[Coming Soon]
-The SNES core is currently in active development. This page will be updated when the core is available for the Retrocade.
+## Two versions: SDRAM and DDR3
 
-Follow progress at [GitHub](https://github.com/Papilio-Retrocade) or join the discussion at [community.papilioworks.com](https://community.papilioworks.com).
-:::
+The Super Nintendo card on the [Cores page](https://papilioworks.com/cores/) has a **Version** choice.
+
+| Version | Memory | For |
+|---|---|---|
+| **SDRAM** (default) | SDRAM chip on the carrier board | Playing |
+| **DDR3 (test version)** | DDR3 on the Tang Primer 20K module | Helping us test |
+
+The SDRAM release (v0.1) can show some speckle in the picture. Both versions use the same menu, games folder and settings. The menu title of the DDR3 version is "SNES (DDR3 test)". To go back, choose SDRAM on the same card.
+
+### Help us test
+
+Play the same games on both versions. If they behave differently, post on [community.papilioworks.com](https://community.papilioworks.com) with:
+
+- the game and the version
+- what happened (freeze, wrong picture, wrong sound) and after how long
+- whether it happens every time
+
+Playing with a gamepad and saving have not been tested on the DDR3 version yet, so don't trust it with a save you care about.
 
 ---
 

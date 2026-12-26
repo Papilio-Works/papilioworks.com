@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T17:17:21.287Z",
+  "generatedAt": "2026-12-26T21:37:31.562Z",
   "cores": [
     {
       "id": "c64",
@@ -89,6 +89,17 @@
       "format": "bin",
       "size": 907418,
       "sha256": "e6e09ee059adad9c27edcd5b81bd2878bfb57b10a6af784a95317cf18e1ffab1"
+    },
+    {
+      "id": "snesddr3",
+      "available": true,
+      "release": "v0.2.0-ddr3-beta.1",
+      "publishedAt": "2026-12-26T21:36:12Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/snescore/releases/tag/v0.2.0-ddr3-beta.1",
+      "fileName": "snesddr3-v0.2.0-ddr3-beta.1.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "e0c31d320c188a5d2e18d592ac0266f26e87e11123ad48feb090b8f52d8cb300"
     },
     {
       "id": "pce",

@@ -68,6 +68,18 @@ const sidebars = {
     },
     {
       type: 'category',
+      label: 'Libraries',
+      link: { type: 'doc', id: 'libraries/index' },
+      items: [
+        'libraries/spi-slave',
+        'libraries/wishbone-bus',
+        'libraries/wishbone-register',
+        'libraries/wishbone-bram',
+        'libraries/wishbone-rgb-led',
+      ],
+    },
+    {
+      type: 'category',
       label: 'Advanced',
       items: [
         'advanced/contributing-cores',

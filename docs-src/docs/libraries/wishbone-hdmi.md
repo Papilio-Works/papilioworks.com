@@ -35,6 +35,10 @@ The peripheral takes 32 KB of the extended tier: **0x2000-0x9FFF** on the bus. I
 | `0x0020-0x00FF` | Text mode registers and character RAM |
 | `0x0100-0x4BFF` | Framebuffer, one RGB332 byte per pixel (160 x 120) |
 
+The peripheral enforces the window: requests outside 0x2000-0x9FFF are acknowledged with data 0 and never reach the video core.
+
+The simple SPI bridge (legacy mode) moves one byte per transfer, so burst-based calls (`clearFramebuffer`, `drawColorBars`, `fillRect`) need the shared-bus design.
+
 SDRAM and DDR3 live in the large tier (0x01_0000 and up), so they cannot overlap the window. `0xA000-0xFFFF` stays free for another extended-tier peripheral (for example block RAM) behind the extended-tier router.
 
 ## ESP32

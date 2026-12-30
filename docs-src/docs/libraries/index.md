@@ -48,7 +48,7 @@ lib_deps =
     https://github.com/Papilio-Labs/papilio_os.git   ; optional: serial command line
 ```
 
-The FPGA can be built with the Gowin toolchain or with the open-source toolchain (`board_build.fpga_toolchain = oss`). Library gateware in an `archive/` folder is retired code and is not built.
+The FPGA can be built with the Gowin toolchain or with the open-source toolchain (`board_build.fpga_toolchain = oss`). Check the picture on the board after every open-source HDMI build: a passing build does not show that the HDMI pins are driven correctly (see the HDMI library page). Library gateware in an `archive/` folder is retired code and is not built.
 
 ## Optional command line
 

@@ -26,6 +26,12 @@ Copy `gateware/constraints/papilio_retrocade.cst` into `fpga/constraints/` of yo
 
 With the Gowin toolchain, put all pins of the project in one `.cst` file. Gowin EDA reads only one of several and places the other pins anywhere, without an error.
 
+### Open-source toolchain
+
+Build with `board_build.fpga_toolchain = oss` and platform-gowin 1.4.0 or later, and keep `IO_TYPE=LVCMOS33D` on the TMDS pins, as `papilio_retrocade.cst` does. Older platform versions build without an error, but the board shows no picture: `gowin_pack` drives the TMDS pairs differently from Gowin EDA. **Check the picture on the board after every open-source build.** A finished build and a good Fmax say nothing about the output pins.
+
+Without audio the stream is HDMI (with the AVI InfoFrame), not DVI. In the board test a capture device locked onto a plain DVI stream on about one load in five, with both toolchains. Set `HDMI_MODE` to 0 on `papilio_hdmi_wb` for a DVI stream, for a display that wants it.
+
 ### Address window
 
 The peripheral takes 32 KB of the extended tier: **0x2000-0x9FFF** on the bus. Inside the window:

@@ -17,6 +17,7 @@ The Papilio libraries add FPGA peripherals to a Retrocade project and give the E
 | [papilio_wishbone_bram](./wishbone-bram) | Block RAM behind the bus |
 | [papilio_wishbone_rgb_led](./wishbone-rgb-led) | WS2812B RGB LED controller |
 | [papilio_wishbone_hdmi](./wishbone-hdmi) | HDMI 720p video: test patterns, text and framebuffer |
+| [papilio_wishbone_audio](./wishbone-audio) | SID 6581, YM2149 and POKEY sound chips with a mixer and audio output |
 
 ## How the pieces fit
 
@@ -24,6 +25,7 @@ The Papilio libraries add FPGA peripherals to a Retrocade project and give the E
 ESP32-S3  --SPI (GPIO 1-4)-->  pwb_wb_system (papilio_wishbone_bus)
                                  |- slot 0  0x0000  register block
                                  |- slot 1  0x0100  RGB LED
+                                 |- slot 2  0x0200  audio (SID, YM2149, POKEY)
                                  |- ...
                                  `- extended tier 0x2000-0xFFFF  BRAM, video, ...
 ```
@@ -42,6 +44,7 @@ lib_deps =
     https://github.com/Papilio-Labs/papilio_wishbone_bram.git
     https://github.com/Papilio-Labs/papilio_wishbone_rgb_led.git
     https://github.com/Papilio-Labs/papilio_wishbone_hdmi.git
+    https://github.com/Papilio-Labs/papilio_wishbone_audio.git
     https://github.com/Papilio-Labs/papilio_os.git   ; optional: serial command line
 ```
 

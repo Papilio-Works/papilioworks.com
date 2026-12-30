@@ -16,7 +16,7 @@ The Papilio libraries add FPGA peripherals to a Retrocade project and give the E
 | [papilio_wishbone_register](./wishbone-register) | 16 read/write registers, for tests and reference designs |
 | [papilio_wishbone_bram](./wishbone-bram) | Block RAM behind the bus |
 | [papilio_wishbone_rgb_led](./wishbone-rgb-led) | WS2812B RGB LED controller |
-| [papilio_wishbone_hdmi](./wishbone-hdmi) | HDMI 720p video: test patterns, text and framebuffer |
+| [papilio_wishbone_hdmi](./wishbone-hdmi) | HDMI 720p video: test patterns, text and framebuffer, with optional audio |
 | [papilio_wishbone_audio](./wishbone-audio) | SID 6581, YM2149 and POKEY sound chips with a mixer and audio output |
 
 ## How the pieces fit

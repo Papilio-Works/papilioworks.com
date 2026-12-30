@@ -24,6 +24,8 @@ HDMI video output at 1280 x 720, 60 Hz, controlled from the ESP32 over the Wishb
 
 Copy `gateware/constraints/papilio_retrocade.cst` into `fpga/constraints/` of your project: it places the TMDS pairs (clock P6/T6, data 0 P8/T8, data 1 T11/P11, data 2 R11/T12). The design uses the 27 MHz board clock and builds the 74.25 MHz pixel clock and 371.25 MHz bit clock with the on-chip PLL.
 
+With the Gowin toolchain, put all pins of the project in one `.cst` file. Gowin EDA reads only one of several and places the other pins anywhere, without an error.
+
 ### Address window
 
 The peripheral takes 32 KB of the extended tier: **0x2000-0x9FFF** on the bus. Inside the window:
@@ -31,6 +33,7 @@ The peripheral takes 32 KB of the extended tier: **0x2000-0x9FFF** on the bus. I
 | Offset | Content |
 |--------|---------|
 | `0x0000` | Video mode: 0 test pattern, 1 text, 2 framebuffer |
+| `0x0004-0x000D` | Audio registers, only with `ENABLE_AUDIO` (see [Audio over HDMI](#audio-over-hdmi)) |
 | `0x0010` | Test pattern: 0 colour bars, 1 grid, 2 grayscale ramp |
 | `0x0020-0x00FF` | Text mode registers and character RAM |
 | `0x0100-0x4BFF` | Framebuffer, one RGB332 byte per pixel (160 x 120) |
@@ -71,6 +74,46 @@ void setup() {
 
 Text colours are the 16 `HDMI_COLOR_*` values; the cursor runs 0-79 across and 0-25 down. The Adafruit GFX, U8g2, LVGL and TFT_eSPI adapters (`HQVGA_*.h`) need their own libraries in `lib_deps`.
 
+## Audio over HDMI
+
+From version 0.3.0 the block can send 16-bit stereo sound at 48 kHz with the picture. It is off by default; without it the output is the same as in earlier versions. Set `ENABLE_AUDIO` to 1 and connect a sound source:
+
+```verilog
+`EXT_CONNECT(papilio_hdmi_wb #(.BASE_ADDR(16'h2000), .ENABLE_AUDIO(1)), ext_hdmi),
+    .audio_clk(clk),          // clock of the three signals below
+    .pcm_l(pcm_l),            // signed 16-bit samples
+    .pcm_r(pcm_r),
+    .pcm_valid(pcm_valid),    // high for one clock per stereo sample
+    .O_tmds_clk_p(O_tmds_clk_p),
+    .O_tmds_clk_n(O_tmds_clk_n),
+    .O_tmds_data_p(O_tmds_data_p),
+    .O_tmds_data_n(O_tmds_data_n)
+);
+```
+
+The samples must average exactly 48 kHz and be timed from the 27 MHz board clock. The monitor rebuilds the audio clock from the pixel clock, so samples timed from another crystal slowly drift and click.
+
+To try it, build `examples/HdmiAudioTone`. It plays a 1 kHz test tone from `papilio_hdmi_tone.v`.
+
+On the ESP32:
+
+```cpp
+if (hdmi.hasAudio()) {                       // false when the FPGA design has no audio
+  hdmi.setAudioMute(true);                   // sends silence, the monitor keeps the audio signal
+  PapilioHdmiAudioStatus s = hdmi.getAudioStatus();
+  Serial.println(s.samples);                 // goes up by 48000 per second
+}
+```
+
+| Offset | Content |
+|--------|---------|
+| `0x0004` | Audio control: bit 0 mute |
+| `0x0005` | Audio status: bit 7 audio built in, bit 1 sending, bit 0 muted |
+| `0x0006-0x0009` | Samples sent, 32 bits, low byte first. Reading `0x0006` holds the counter and last sample until the next read of it |
+| `0x000A-0x000D` | Last sample sent, left then right, low byte first. Updated every 4 samples |
+
+The HDMI packet code comes from [hdl-util/hdmi](https://github.com/hdl-util/hdmi) by Sameer Puri, used under the MIT licence.
+
 ## Command line
 
 | Command | Description |
@@ -82,10 +125,12 @@ Text colours are the 16 `HDMI_COLOR_*` values; the cursor runs 0-79 across and 0
 | `hdmi color <fg> [bg]` | Text colours 0-15 |
 | `hdmi cursor <x> <y>` | Cursor position |
 | `hdmi fb [bars\|clear [c]\|pixel x y c\|fill x y w h c]` | Framebuffer |
+| `hdmi audio` | Audio status: sending, muted, samples sent |
+| `hdmi mute [on\|off]` | Mute the HDMI audio |
 | `hdmi tutorial` | Interactive tutorial (one step per Enter) |
 
 Needs `-DENABLE_PAPILIO_OS` as a build flag and `papilio_os` 0.3.0 or newer. See the [overview](./) for the SPI pins (GPIO 1-4) and how to enable the command line.
 
 ## Tests
 
-`tests/sim` has a testbench for each video mode that scans 720p frames and checks the pixels. `tests/hw` has a reference FPGA design (register block plus HDMI) and an ESP32 sketch that checks the registers of all three modes and shows each one on screen for capture.
+`tests/sim` has a testbench for each video mode that scans 720p frames and checks the pixels, and a decoder that checks the HDMI audio stream sample by sample. `tests/hw` has a reference FPGA design (register block plus HDMI) and an ESP32 sketch that checks the registers of all three modes and shows each one on screen for capture.

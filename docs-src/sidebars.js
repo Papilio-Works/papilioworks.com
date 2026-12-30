@@ -77,6 +77,7 @@ const sidebars = {
         'libraries/wishbone-bram',
         'libraries/wishbone-rgb-led',
         'libraries/wishbone-hdmi',
+        'libraries/wishbone-audio',
       ],
     },
     {

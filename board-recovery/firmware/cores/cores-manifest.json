@@ -232,6 +232,17 @@
       "format": "bin",
       "size": 907418,
       "sha256": "6516cd88c09fd6f3d9008b4d7a2c7bd4a683470ea5b6ad35d0be32c2941575b7"
+    },
+    {
+      "id": "atari800",
+      "available": true,
+      "release": "v0.1.0-retrocade",
+      "publishedAt": "2026-12-31T21:45:37Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/Atari800Nano/releases/tag/v0.1.0-retrocade",
+      "fileName": "atari800-retrocade.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "4ed90c2ebd5b7e5edfc91b23a305c9b6feb69d92e8f73922cd18e6c556c82692"
     }
   ]
 }

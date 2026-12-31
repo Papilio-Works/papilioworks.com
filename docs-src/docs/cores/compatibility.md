@@ -17,6 +17,7 @@ Overview of all cores — current status, what works, and what's coming.
 | PCENano | PC Engine / TurboGrafx-16 | 1987 | ✓ Working | HuCard and SuperGrafx games. Saves last until power-off, pads not yet tested with a physical pad |
 | MegaDriveNano | Sega Mega Drive / Genesis | 1988/1989 | ✓ Working | First release (v0.1.0). Sonic 1 and 2 tested. Second pad, 6-button games, large or bank-switched ROMs, battery saves and JP/PAL games untested |
 | open-pocket-gbc (Game Boy) | Nintendo Game Boy / Game Boy Color | 1989/1998 | ✓ Working | First release (v0.1-retrocade). Two homebrew games and MBC1, MBC3 and MBC5 cartridges tested; saves on the SD card. Pad play beyond Libbet and uCity, MBC3 real-time clock, second pad and flash loading untested |
+| Atari800Nano (Atari 800XL) | Atari 800XL (XL mode) | 1983 | ✓ Working | First release (v0.1.0-retrocade). Boots Altirra OS and BASIC, ATR disks with writes, cartridges and XEX programs; ACID800 passes 56 of 58 tests (1 fail, 1 skipped). Keyboard, joysticks, audio, 130XE RAM, XFD and drives D2-D4 not tested yet; 5200 mode not included. Non-commercial licence (Mark Watson) |
 | NESTang | NES | 1983 | 🔧 In Progress | Some games load and play. Many don't yet, and loading from the menu is slow |
 | GBATang | Game Boy / GBA | 1989/2001 | 🔍 Investigating | Feasibility under review |
 | MiSTeryNano | Atari ST | 1985 | 🔍 Investigating | Port paused. Depends on harbaum collaboration |

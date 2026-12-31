@@ -53,6 +53,7 @@ Create these folders at the root of the SD card:
 ├── roms/pce/       ← PC Engine / SuperGrafx games (.pce, .sgx)
 ├── roms/megadrive/ ← Mega Drive / Genesis games (.md, .gen)
 ├── roms/gameboy/   ← Game Boy / Game Boy Color games (.gb, .gbc)
+├── roms/atari800/  ← Atari 800XL disks, cartridges, programs (.atr, .xfd, .xex, .car, .rom)
 ├── snes/           ← SNES ROMs (.sfc, .smc)  [for when SNESTang is ready]
 └── nes/            ← NES ROMs (.nes)          [for when NESTang is ready]
 ```
@@ -74,6 +75,7 @@ Drop your ROM files into the appropriate folder:
 | PC Engine / TurboGrafx-16 | `/roms/pce/` | `.pce`, `.sgx` |
 | Sega Mega Drive / Genesis | `/roms/megadrive/` | `.md`, `.gen` (rename `.bin` to `.md`) |
 | Game Boy / Game Boy Color | `/roms/gameboy/` | `.gb`, `.gbc` |
+| Atari 800XL | `/roms/atari800/` | `.atr`, `.xfd`, `.xex`, `.car`, `.rom` |
 | SNES | `/snes/` | `.sfc`, `.smc` |
 | NES | `/nes/` | `.nes` |
 

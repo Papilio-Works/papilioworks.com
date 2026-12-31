@@ -23,14 +23,22 @@ The library is MIT, but `gateware/papilio_sdram_ctrl.v` derives from nand2mario'
 - A hardware memory test (four patterns) that runs inside the FPGA
 - A paged 256-word window for streaming transfers
 
+## Where it sits on the bus
+
+The SDRAM wrapper is an extended-tier device at `0xC000` by default (window `0xC000-0xC4FF`). That is above the [HDMI](./wishbone-hdmi) window (`0x2000-0x9FFF`) and the [DDR3](./wishbone-ddr3) window (`0xA000-0xB0FF`), so all three can be in one design. Change `BASE_ADDR` in `top.v` and the base address in `PapilioSdram` together if you need another place.
+
 ## ESP32
 
 ```cpp
+#include <SPI.h>
 #include <PapilioSdram.h>
 
-PapilioSdram sdram(&wb);          // see the Overview for the bus setup
+SPIClass fpgaSPI;
+PapilioSdram sdram(0xC000);       // extended-tier base address
 
 void setup() {
+  fpgaSPI.begin(1, 4, 2, 3);       // GPIO 1-4
+  wishboneInit(&fpgaSPI, 3);
   while (!sdram.isReady()) delay(1);
   sdram.writeWord(0x000000, 0xBEEF);
   uint16_t v = sdram.readWord(0x000000);

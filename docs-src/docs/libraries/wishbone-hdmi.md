@@ -48,7 +48,7 @@ The peripheral enforces the window: requests outside 0x2000-0x9FFF are acknowled
 
 The simple SPI bridge (legacy mode) moves one byte per transfer, so burst-based calls (`clearFramebuffer`, `drawColorBars`, `fillRect`) need the shared-bus design.
 
-SDRAM and DDR3 live in the large tier (0x01_0000 and up), so they cannot overlap the window. `0xA000-0xFFFF` stays free for another extended-tier peripheral (for example block RAM) behind the extended-tier router.
+The bus addresses `0x0000-0xFFFF`, so other extended-tier peripherals sit above the window: DDR3 at `0xA000-0xB0FF` and SDRAM at `0xC000-0xC4FF` by default, which leaves `0xB100-0xBFFF` and `0xC500-0xFFFF` free for another extended-tier peripheral (for example block RAM) behind the extended-tier router.
 
 ## ESP32
 

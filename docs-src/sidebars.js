@@ -79,6 +79,13 @@ const sidebars = {
         'libraries/wishbone-rgb-led',
         'libraries/wishbone-hdmi',
         'libraries/wishbone-audio',
+        'libraries/papilio-os',
+        'libraries/wishbone-sdram',
+        'libraries/wishbone-ddr3',
+        'libraries/lib-template',
+        'libraries/dev-tools',
+        'libraries/project-template',
+        'libraries/platform-gowin',
       ],
     },
     {

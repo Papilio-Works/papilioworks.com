@@ -18,6 +18,13 @@ The Papilio libraries add FPGA peripherals to a Retrocade project and give the E
 | [papilio_wishbone_rgb_led](./wishbone-rgb-led) | WS2812B RGB LED controller |
 | [papilio_wishbone_hdmi](./wishbone-hdmi) | HDMI 720p video: test patterns, text and framebuffer, with optional audio |
 | [papilio_wishbone_audio](./wishbone-audio) | SID 6581, YM2149 and POKEY sound chips with a mixer and audio output |
+| [papilio_os](./papilio-os) | Optional command line and AI protocol on the USB serial port |
+| [papilio_wishbone_sdram](./wishbone-sdram) | 32 MB SDRAM behind the bus |
+| [papilio_wishbone_ddr3](./wishbone-ddr3) | 128 MB DDR3 with a hardware memory test |
+| [papilio_lib_template](./lib-template) | Starting point for a new library |
+| [papilio_dev_tools](./dev-tools) | Simulation, VCD and test tools |
+| [papilio-project-template](./project-template) | ESP32 and FPGA project to start from |
+| [platform-gowin](./platform-gowin) | PlatformIO platform for Gowin FPGAs |
 
 ## How the pieces fit
 

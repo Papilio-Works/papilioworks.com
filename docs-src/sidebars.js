@@ -31,6 +31,7 @@ const sidebars = {
         'papilio-loader/saved-files-library',
         'papilio-loader/wifi-log-monitor',
         'papilio-loader/api-and-automation',
+        'papilio-loader/mcp-board-tools',
         'papilio-loader/troubleshooting',
       ],
     },

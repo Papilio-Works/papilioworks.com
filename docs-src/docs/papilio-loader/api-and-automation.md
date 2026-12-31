@@ -33,6 +33,8 @@ Available tools:
 | `flash_device_ota` | Program the FPGA or ESP32 over WiFi |
 | `get_flash_status` | Check progress of a flash in progress |
 
+The Desktop App also has tools for the program running on the board, the Wishbone bus and the HDMI picture: see [AI Board Tools](./mcp-board-tools.md).
+
 With this connected, you can say *"flash the latest A2600 core to my Retrocade at 10.0.4.35"* and let the assistant do it.
 
 :::note

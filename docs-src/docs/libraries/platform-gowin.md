@@ -25,6 +25,15 @@ Then choose a toolchain:
 - **Open source:** `board_build.fpga_toolchain = oss`. Needs the OSS CAD Suite (set `OSS_CAD_SUITE` or `board_build.oss_cad_suite_path`).
 - **Gowin EDA:** the default. Install Gowin EDA Educational and, if it is not in a standard place, set `GOWIN_HOME`.
 
+## Build options
+
+Set these per environment as `board_build.<name>`:
+
+| Option | Values | What it does |
+|---|---|---|
+| `use_sspi_as_gpio`, `use_mspi_as_gpio`, `use_jtag_as_gpio`, `use_ready_as_gpio`, `use_done_as_gpio` | `1` | Use that configuration pin as regular I/O |
+| `verilog_std` | `v2001`, `sysv2017` | Verilog language standard for Gowin synthesis. Needed by [papilio_wishbone_ddr3](./wishbone-ddr3). The open-source flow ignores it |
+
 ## Features
 
 - Finds HDL sources by itself, including mixed Verilog and VHDL projects

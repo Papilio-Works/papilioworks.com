@@ -26,6 +26,18 @@ Version 0.x. It was simulated, fitted with the Gowin tools and run on a Retrocad
 
 The memory is 64 M words of 16 bits (26-bit word address). The controller closes the page after every access and refreshes by itself.
 
+## Build setup
+
+DDR3 builds with **Gowin EDA only**. The open-source flow (Yosys and nextpnr) can't place the DDR3 PHY, so a project that includes this library must set `board_build.fpga_toolchain = gowin`. The PHY is SystemVerilog in `.v` files, so also turn on the SystemVerilog standard in `platformio.ini`:
+
+```ini
+[env:fpga]
+board_build.fpga_toolchain = gowin
+board_build.verilog_std = sysv2017
+```
+
+Copy `papilio_retrocade.cst` and `.sdc` from the library's `gateware/constraints/` into `fpga/constraints/`. The `verilog_std` option needs a [platform-gowin](./platform-gowin) newer than v1.4.0.
+
 ## ESP32
 
 ```cpp

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T19:29:35.071Z",
+  "generatedAt": "2026-12-31T22:04:02.538Z",
   "cores": [
     {
       "id": "c64",
@@ -124,6 +124,17 @@
       "sha256": "ab36027002ee56be75bd46cf4a8f6d05cd0a3146522e424c9449aa3b64dd61b1"
     },
     {
+      "id": "atari800",
+      "available": true,
+      "release": "v0.1.0-retrocade",
+      "publishedAt": "2026-12-31T21:45:37Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/Atari800Nano/releases/tag/v0.1.0-retrocade",
+      "fileName": "atari800-v0.1.0-retrocade.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "4ed90c2ebd5b7e5edfc91b23a305c9b6feb69d92e8f73922cd18e6c556c82692"
+    },
+    {
       "id": "nes",
       "available": true,
       "release": "v0.1.0-retrocade",
@@ -232,17 +243,6 @@
       "format": "bin",
       "size": 907418,
       "sha256": "6516cd88c09fd6f3d9008b4d7a2c7bd4a683470ea5b6ad35d0be32c2941575b7"
-    },
-    {
-      "id": "atari800",
-      "available": true,
-      "release": "v0.1.0-retrocade",
-      "publishedAt": "2026-12-31T21:45:37Z",
-      "releaseUrl": "https://github.com/Papilio-Retrocade/Atari800Nano/releases/tag/v0.1.0-retrocade",
-      "fileName": "atari800-retrocade.bin",
-      "format": "bin",
-      "size": 907418,
-      "sha256": "4ed90c2ebd5b7e5edfc91b23a305c9b6feb69d92e8f73922cd18e6c556c82692"
     }
   ]
 }

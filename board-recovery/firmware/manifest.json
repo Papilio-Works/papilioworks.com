@@ -1,15 +1,15 @@
 {
-  "version": "Bootloader v0.1.5 + FPGA-Companion v2.2.11",
-  "fileName": "papilio-migration-v2.2.11-bootloader-v0.1.5-merged.bin",
+  "version": "Bootloader v0.1.5 + FPGA-Companion v2.2.13",
+  "fileName": "papilio-migration-v2.2.13-bootloader-v0.1.5-merged.bin",
   "size": 4194304,
-  "publishedAt": "2026-12-23T05:56:30Z",
-  "sourceUrl": "https://github.com/Papilio-Retrocade/FPGA-Companion/releases/download/v2.2.11/papilio-migration-v2.2.11-merged.bin",
+  "publishedAt": "2026-12-31T16:07:35Z",
+  "sourceUrl": "https://github.com/Papilio-Retrocade/FPGA-Companion/releases/download/v2.2.13/papilio-migration-v2.2.13-merged.bin",
   "sourceAssets": {
     "bootloaderApp": "https://github.com/Papilio-Labs/papilio-esp-bootloader/releases/download/v0.1.5/papilio-esp-bootloader-v0.1.5.bin",
-    "companionApp": "https://github.com/Papilio-Retrocade/FPGA-Companion/releases/download/v2.2.11/fpga_companion-v2.2.11.bin",
-    "companionMigration": "https://github.com/Papilio-Retrocade/FPGA-Companion/releases/download/v2.2.11/papilio-migration-v2.2.11-merged.bin"
+    "companionApp": "https://github.com/Papilio-Retrocade/FPGA-Companion/releases/download/v2.2.13/fpga_companion-v2.2.13.bin",
+    "companionMigration": "https://github.com/Papilio-Retrocade/FPGA-Companion/releases/download/v2.2.13/papilio-migration-v2.2.13-merged.bin"
   },
-  "fetchedAt": "2026-12-30T19:00:14.430Z",
+  "fetchedAt": "2026-12-31T19:29:26.273Z",
   "components": {
     "bootloader": {
       "name": "Papilio ESP Bootloader",
@@ -19,17 +19,17 @@
     },
     "companion": {
       "name": "FPGA-Companion",
-      "release": "v2.2.11",
-      "releaseUrl": "https://github.com/Papilio-Retrocade/FPGA-Companion/releases/tag/v2.2.11",
+      "release": "v2.2.13",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/FPGA-Companion/releases/tag/v2.2.13",
       "repoUrl": "https://github.com/Papilio-Retrocade/FPGA-Companion"
     }
   },
   "artifacts": {
     "bootloader": {
-      "fileName": "papilio-migration-v2.2.11-bootloader-v0.1.5-merged.bin",
+      "fileName": "papilio-migration-v2.2.13-bootloader-v0.1.5-merged.bin",
       "size": 4194304,
-      "sourceUrl": "https://github.com/Papilio-Retrocade/FPGA-Companion/releases/download/v2.2.11/papilio-migration-v2.2.11-merged.bin",
-      "sha256": "a8941215cd07dd8c4ffd88e82632608bd7ce42f6ad6fc6610d2f61c7e74fa124",
+      "sourceUrl": "https://github.com/Papilio-Retrocade/FPGA-Companion/releases/download/v2.2.13/papilio-migration-v2.2.13-merged.bin",
+      "sha256": "4bdb12537bfd6146dd6db4ea3964de978934b4e0bb8c2cfd2b8722725fef0488",
       "release": "v0.1.5"
     },
     "a2600Core": {

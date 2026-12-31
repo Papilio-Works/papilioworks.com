@@ -16,6 +16,7 @@ Overview of all cores — current status, what works, and what's coming.
 | SNESTang | Super Nintendo | 1990 | 🔧 Early release | Mode 7 ✓, SuperFX pending. SDRAM version, plus a [DDR3 test version](./snes.md) |
 | PCENano | PC Engine / TurboGrafx-16 | 1987 | ✓ Working | HuCard and SuperGrafx games. Saves last until power-off, pads not yet tested with a physical pad |
 | MegaDriveNano | Sega Mega Drive / Genesis | 1988/1989 | ✓ Working | First release (v0.1.0). Sonic 1 and 2 tested. Second pad, 6-button games, large or bank-switched ROMs, battery saves and JP/PAL games untested |
+| open-pocket-gbc (Game Boy) | Nintendo Game Boy / Game Boy Color | 1989/1998 | ✓ Working | First release (v0.1-retrocade). Two homebrew games and MBC1, MBC3 and MBC5 cartridges tested; saves on the SD card. Pad play beyond Libbet and uCity, MBC3 real-time clock, second pad and flash loading untested |
 | NESTang | NES | 1983 | 🔧 In Progress | Some games load and play. Many don't yet, and loading from the menu is slow |
 | GBATang | Game Boy / GBA | 1989/2001 | 🔍 Investigating | Feasibility under review |
 | MiSTeryNano | Atari ST | 1985 | 🔍 Investigating | Port paused. Depends on harbaum collaboration |

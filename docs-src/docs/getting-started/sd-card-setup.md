@@ -52,6 +52,7 @@ Create these folders at the root of the SD card:
 ├── c64/            ← Commodore 64 ROMs (.d64, .prg, .crt)
 ├── roms/pce/       ← PC Engine / SuperGrafx games (.pce, .sgx)
 ├── roms/megadrive/ ← Mega Drive / Genesis games (.md, .gen)
+├── roms/gameboy/   ← Game Boy / Game Boy Color games (.gb, .gbc)
 ├── snes/           ← SNES ROMs (.sfc, .smc)  [for when SNESTang is ready]
 └── nes/            ← NES ROMs (.nes)          [for when NESTang is ready]
 ```
@@ -72,6 +73,7 @@ Drop your ROM files into the appropriate folder:
 | Commodore 64 | `/c64/` | `.d64`, `.prg`, `.crt`, `.tap` |
 | PC Engine / TurboGrafx-16 | `/roms/pce/` | `.pce`, `.sgx` |
 | Sega Mega Drive / Genesis | `/roms/megadrive/` | `.md`, `.gen` (rename `.bin` to `.md`) |
+| Game Boy / Game Boy Color | `/roms/gameboy/` | `.gb`, `.gbc` |
 | SNES | `/snes/` | `.sfc`, `.smc` |
 | NES | `/nes/` | `.nes` |
 

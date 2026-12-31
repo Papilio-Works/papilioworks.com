@@ -43,6 +43,7 @@ const sidebars = {
         'cores/commodore-64',
         'cores/pc-engine',
         'cores/mega-drive',
+        'cores/game-boy',
         'cores/snes',
         'cores/nes',
         'cores/compatibility',

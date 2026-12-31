@@ -31,6 +31,7 @@ Download a Retrocade-ready `.bin` bitstream for the core you want to load:
 | Commodore 64 (C64Nano) | [C64Nano_Retrocade.bin](https://github.com/Papilio-Retrocade/C64Nano/releases/download/v2.9.13-retrocade/C64Nano_Retrocade.bin) (v2.9.13-retrocade) |
 | PC Engine / TurboGrafx-16 (PCENano) | [pce_retrocade.bin](https://github.com/Papilio-Retrocade/PCENano/releases/download/v0.1-retrocade/pce_retrocade.bin) (v0.1-retrocade) |
 | Sega Mega Drive / Genesis (MegaDriveNano) | [megadrive_retrocade.bin](https://github.com/Papilio-Retrocade/MegaDriveNano/releases/download/v0.1.0/megadrive_retrocade.bin) (v0.1.0) |
+| Game Boy / Game Boy Color | [gb_retrocade.bin](https://github.com/Papilio-Retrocade/open-pocket-gbc/releases/download/v0.1-retrocade/gb_retrocade.bin) (v0.1-retrocade) |
 
 If v2.9.13-retrocade gives you trouble, the [v2.9.7.1-retrocade](https://github.com/Papilio-Retrocade/C64Nano/releases/tag/v2.9.7.1-retrocade) release is the fallback.
 

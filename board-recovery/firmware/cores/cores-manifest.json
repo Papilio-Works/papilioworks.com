@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T22:04:02.538Z",
+  "generatedAt": "2026-12-31T22:12:15.069Z",
   "cores": [
     {
       "id": "c64",
@@ -122,6 +122,17 @@
       "format": "bin",
       "size": 907418,
       "sha256": "ab36027002ee56be75bd46cf4a8f6d05cd0a3146522e424c9449aa3b64dd61b1"
+    },
+    {
+      "id": "gameboy",
+      "available": true,
+      "release": "v0.1-retrocade",
+      "publishedAt": "2026-12-31T18:19:32Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/open-pocket-gbc/releases/tag/v0.1-retrocade",
+      "fileName": "gameboy-v0.1-retrocade.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "bc11ef50a4b852bdd2c174b3554f7d50e3abc35ec64d67a2ff65a15bf6d083ef"
     },
     {
       "id": "atari800",

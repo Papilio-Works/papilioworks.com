@@ -36,7 +36,7 @@ board_build.fpga_toolchain = gowin
 board_build.verilog_std = sysv2017
 ```
 
-Copy `papilio_retrocade.cst` and `.sdc` from the library's `gateware/constraints/` into `fpga/constraints/`. The `verilog_std` option needs a [platform-gowin](./platform-gowin) newer than v1.4.0.
+Copy `papilio_retrocade.cst` and `.sdc` from the library's `gateware/constraints/` into `fpga/constraints/`. The `verilog_std` option needs a [platform-gowin](./platform-gowin) v1.5.0 or newer.
 
 ## ESP32
 

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T22:12:15.069Z",
+  "generatedAt": "2027-01-01T17:07:56.350Z",
   "cores": [
     {
       "id": "c64",
@@ -151,7 +151,7 @@
       "release": "sega8-v0.1",
       "publishedAt": "2027-01-01T03:06:02Z",
       "releaseUrl": "https://github.com/Papilio-Retrocade/PCENano/releases/tag/sega8-v0.1",
-      "fileName": "sega8_retrocade.bin",
+      "fileName": "sega8-sega8-v0.1.bin",
       "format": "bin",
       "size": 907418,
       "sha256": "dfbe1f9adf138c990da3b8c448c1f20a9f72eb5ae598e3ffc8012c68955371d7"

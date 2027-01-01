@@ -58,6 +58,7 @@ Connect a USB or Bluetooth pad (see [Pair Your Controller](../getting-started/pa
 - NTSC only. No FM sound (Japanese Master System), no SG-1000 games, no PAL timing and no link cable.
 - Full frame zoom stretches the Game Gear picture wider than the real screen.
 - Not all cartridge mappers were tested; set the Board by hand if a game does not start.
+- Not tested yet: Pause on a Master System game, Game Gear stereo by ear, SMS-mode Game Gear, a Defenders of Oasis save surviving Reset, and booting from flash after a power cycle.
 
 ## Licence
 

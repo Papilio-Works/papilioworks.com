@@ -19,7 +19,7 @@ Overview of all cores — current status, what works, and what's coming.
 | open-pocket-gbc (Game Boy) | Nintendo Game Boy / Game Boy Color | 1989/1998 | ✓ Working | First release (v0.1-retrocade). Two homebrew games and MBC1, MBC3 and MBC5 cartridges tested; saves on the SD card. Pad play beyond Libbet and uCity, MBC3 real-time clock, second pad and flash loading untested |
 | Atari800Nano (Atari 800XL) | Atari 800XL (XL mode) | 1983 | ✓ Working | First release (v0.1.0-retrocade). Boots Altirra OS and BASIC, ATR disks with writes, cartridges and XEX programs; ACID800 passes 56 of 58 tests (1 fail, 1 skipped). Keyboard, joysticks, audio, 130XE RAM, XFD and drives D2-D4 not tested yet; 5200 mode not included. Non-commercial licence (Mark Watson) |
 | PCENano (Sega 8-bit) | Sega Game Gear / Master System | 1990/1985 | ✓ Working | First release (sega8-v0.1). Columns, Micro Machines, Defenders of Oasis and two homebrew games tested on the Game Gear side. Saves last until power-off, NTSC only, no FM, SG-1000, PAL or link. SMS Pause, stereo, SMS-mode Game Gear and boot from flash after a power cycle untested. GPL-3.0 |
-| NESTang | NES | 1983 | 🔧 In Progress | Some games load and play. Many don't yet, and loading from the menu is slow |
+| NESTang | NES | 1983 | 🔧 In Progress | Some games load and play. Many don't yet, and loading from the menu is slow. SDRAM version, plus a [DDR3 test version](./nes.md) |
 | GBATang | Game Boy / GBA | 1989/2001 | 🔍 Investigating | Feasibility under review |
 | MiSTeryNano | Atari ST | 1985 | 🔍 Investigating | Port paused. Depends on harbaum collaboration |
 | NanoMig | Amiga | 1985 | 🔍 Investigating | Depends on harbaum collaboration |

@@ -46,7 +46,7 @@ What's working, what's coming, and what's planned for the Papilio Retrocade ecos
 | Mega Drive / Genesis (MegaDriveNano) | ✓ Working (first release, v0.1.0) |
 | Game Boy / Game Boy Color | ✓ Working (first release, v0.1-retrocade) |
 | SNES (SNESTang) | 🔧 Early release (v0.1), DDR3 test version available |
-| NES (NESTang) | 🔧 In Progress |
+| NES (NESTang) | 🔧 In Progress, DDR3 test version available |
 | Game Boy / GBA | 🔍 Investigating |
 | Atari ST / Amiga | 🔍 Investigating (Atari ST port paused; depends on harbaum) |
 

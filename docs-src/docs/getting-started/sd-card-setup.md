@@ -54,6 +54,8 @@ Create these folders at the root of the SD card:
 ├── roms/megadrive/ ← Mega Drive / Genesis games (.md, .gen)
 ├── roms/gameboy/   ← Game Boy / Game Boy Color games (.gb, .gbc)
 ├── roms/atari800/  ← Atari 800XL disks, cartridges, programs (.atr, .xfd, .xex, .car, .rom)
+├── roms/gamegear/  ← Game Gear cartridges (.gg)
+├── roms/sms/       ← Master System cartridges (.sms, .sg, .bin)
 ├── snes/           ← SNES ROMs (.sfc, .smc)  [for when SNESTang is ready]
 └── nes/            ← NES ROMs (.nes)          [for when NESTang is ready]
 ```
@@ -76,6 +78,8 @@ Drop your ROM files into the appropriate folder:
 | Sega Mega Drive / Genesis | `/roms/megadrive/` | `.md`, `.gen` (rename `.bin` to `.md`) |
 | Game Boy / Game Boy Color | `/roms/gameboy/` | `.gb`, `.gbc` |
 | Atari 800XL | `/roms/atari800/` | `.atr`, `.xfd`, `.xex`, `.car`, `.rom` |
+| Game Gear | `/roms/gamegear/` | `.gg` |
+| Master System | `/roms/sms/` | `.sms`, `.sg`, `.bin` |
 | SNES | `/snes/` | `.sfc`, `.smc` |
 | NES | `/nes/` | `.nes` |
 

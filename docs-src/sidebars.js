@@ -45,6 +45,7 @@ const sidebars = {
         'cores/mega-drive',
         'cores/game-boy',
         'cores/atari-800xl',
+        'cores/sega-8bit',
         'cores/snes',
         'cores/nes',
         'cores/compatibility',

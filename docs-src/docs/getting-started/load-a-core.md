@@ -33,6 +33,7 @@ Download a Retrocade-ready `.bin` bitstream for the core you want to load:
 | Sega Mega Drive / Genesis (MegaDriveNano) | [megadrive_retrocade.bin](https://github.com/Papilio-Retrocade/MegaDriveNano/releases/download/v0.1.0/megadrive_retrocade.bin) (v0.1.0) |
 | Game Boy / Game Boy Color | [gb_retrocade.bin](https://github.com/Papilio-Retrocade/open-pocket-gbc/releases/download/v0.1-retrocade/gb_retrocade.bin) (v0.1-retrocade) |
 | Atari 800XL (Atari800Nano) | [atari800-retrocade.bin](https://github.com/Papilio-Retrocade/Atari800Nano/releases/download/v0.1.0-retrocade/atari800-retrocade.bin) (v0.1.0-retrocade) |
+| Game Gear / Master System (PCENano) | [sega8_retrocade.bin](https://github.com/Papilio-Retrocade/PCENano/releases/download/sega8-v0.1/sega8_retrocade.bin) (sega8-v0.1) |
 
 If v2.9.13-retrocade gives you trouble, the [v2.9.7.1-retrocade](https://github.com/Papilio-Retrocade/C64Nano/releases/tag/v2.9.7.1-retrocade) release is the fallback.
 

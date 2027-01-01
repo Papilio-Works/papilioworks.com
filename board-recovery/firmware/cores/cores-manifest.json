@@ -146,6 +146,17 @@
       "sha256": "4ed90c2ebd5b7e5edfc91b23a305c9b6feb69d92e8f73922cd18e6c556c82692"
     },
     {
+      "id": "sega8",
+      "available": true,
+      "release": "sega8-v0.1",
+      "publishedAt": "2027-01-01T03:06:02Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/PCENano/releases/tag/sega8-v0.1",
+      "fileName": "sega8_retrocade.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "dfbe1f9adf138c990da3b8c448c1f20a9f72eb5ae598e3ffc8012c68955371d7"
+    },
+    {
       "id": "nes",
       "available": true,
       "release": "v0.1.0-retrocade",

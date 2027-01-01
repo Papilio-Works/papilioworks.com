@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T17:19:19.574Z",
+  "generatedAt": "2027-01-01T17:33:45.165Z",
   "cores": [
     {
       "id": "c64",
@@ -166,6 +166,17 @@
       "format": "bin",
       "size": 907418,
       "sha256": "1bdb5bc009fb4e3ceaef92d2f51ec4736d53456351b470e6af811bb10a0ae754"
+    },
+    {
+      "id": "nesddr3",
+      "available": true,
+      "release": "v0.2.0-ddr3-beta.1",
+      "publishedAt": "2027-01-01T17:10:14Z",
+      "releaseUrl": "https://github.com/Papilio-Retrocade/nestang/releases/tag/v0.2.0-ddr3-beta.1",
+      "fileName": "nesddr3-v0.2.0-ddr3-beta.1.bin",
+      "format": "bin",
+      "size": 907418,
+      "sha256": "ed9d6442339beba6456864ba51fc8f53ecd9d0520df65e56651d3729d0ba6e84"
     },
     {
       "id": "arcade:pacman",
